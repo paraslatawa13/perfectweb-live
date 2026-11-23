@@ -337,7 +337,7 @@ export default function IndustryExplorer() {
             ))}
           </div>
           <div className="ie__story-foot">
-            <a href="#case-study">
+            <a href="/case-studies">
               See how we did it <ArrowRight size={13} />
             </a>
           </div>

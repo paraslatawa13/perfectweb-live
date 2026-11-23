@@ -1544,7 +1544,7 @@ a.readMore {color: #FE5F15;text-decoration: none;}.BlogContent p {margin: 0;}
 .caseCategroy {position: absolute;bottom: 0;background: #fff;width: 80%;margin: 0;display: flex;align-items: center;padding: 10px;flex-wrap: wrap;gap: 12px;z-index: 9;}
 .caseStudyContent h2 {margin: 0 0 15px 0;line-height: normal;font-size: 28px;}
 .caseStudyContent img {width: 100%;}
-.caseCategroy p {margin: 0;background: linear-gradient(256.19deg, #FE5F15 0.74%, #143063 58.01%), linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2));color: #fff;font-size: 12px;padding: 3px 10px;border-radius: 64px;}
+.caseCategroy p {margin: 0;background: linear-gradient(256.19deg, #FE5F15 0.74%, #143063 58.01%), linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2));color: #fff !important;font-size: 12px;padding: 3px 10px;border-radius: 64px;}
 .caseContent {display: flex;flex-direction: column;gap: 10px;margin: 20px 0 0;}
 .contactUsbanner.padd {background: linear-gradient(263.84deg, #FE5F15 0%, #295199 55.28%), linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2));padding-bottom: 200px;}
 .contactUsbanner .c-h-content {text-align: center;}
