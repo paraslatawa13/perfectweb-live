@@ -2174,7 +2174,7 @@ footer.styles-module_chatFooter__TGv0P {display: none;}.custom-chat-btn {padding
   --tag-text: #2a4de0;
   --card-bg: #f5f8ff;
   --card-border: #e3eafc;
-   box-shadow: 0 4px 15px rgba(37, 99, 235, 0.25);
+   box-shadow: 0 4px 15px rgba(37, 99, 235, 0.15);
 }
 
 .guide-card--purple {
@@ -2183,7 +2183,7 @@ footer.styles-module_chatFooter__TGv0P {display: none;}.custom-chat-btn {padding
   --tag-text: #7c3aed;
   --card-bg: #faf7ff;
   --card-border: #ece4fb;
-      box-shadow: 0 4px 15px rgba(124, 58, 237, 0.25);
+      box-shadow: 0 4px 15px rgba(124, 58, 237, 0.15);
 }
 
 .guide-card--green {
@@ -2192,7 +2192,7 @@ footer.styles-module_chatFooter__TGv0P {display: none;}.custom-chat-btn {padding
   --tag-text: #0e8f63;
   --card-bg: #f3faf6;
   --card-border: #dcefe4;
-  box-shadow: 0 4px 15px rgba(5, 150, 105, 0.25);
+  box-shadow: 0 4px 15px rgba(5, 150, 105, 0.15);
 
 }
 
@@ -2942,6 +2942,7 @@ border: 1px solid #c4b5fd;
   color: var(--accent);
   background: var(--icon-bg);
   border-radius: 10px;
+  border: 1px solid;
 }
 
 .rtt-card__label {
@@ -3747,11 +3748,15 @@ border: 1px solid #c4b5fd;
 
 
 
+.process-container {
+  background: linear-gradient(90deg, #eef3ff 0%, #f8faff 18%, #fbfcff 70%, #ffffff 100%);
+}
 .process-container .pp-steps {
   display: block;
   list-style: none;
   margin: 38px 0 0;
   padding: 0;
+
 }
 
 .process-container .pp-step {
@@ -3774,7 +3779,7 @@ border: 1px solid #c4b5fd;
   left: 31px;
   top: 55px;
   width: 2px;
-  height: 44px;
+  height: 100px;
   background: #d5dcea;
 }
 
@@ -3804,7 +3809,7 @@ border: 1px solid #c4b5fd;
   margin: 0;
   padding: 16px 20px;
   border-radius: 20px;
-  background: #f0f4fe4d;
+  background: #fff;
   border: 1px solid #e3eafb;
   box-shadow: 0 4px 14px rgba(40, 70, 140, 0.05);
 }
@@ -4507,7 +4512,7 @@ section.FreeFirstLook-Section.padd {
 .twgs {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(90deg, #eef3ff 0%, #f8faff 18%, #fbfcff 70%, #ffffff 100%);
+  /* background: linear-gradient(90deg, #eef3ff 0%, #f8faff 18%, #fbfcff 70%, #ffffff 100%); */
   isolation: isolate;
 }
 
@@ -4857,6 +4862,10 @@ section.FreeFirstLook-Section.padd {
     border-radius: 6px;
     box-shadow: 0 14px 34px rgba(60, 90, 200, 0.1),
     0 2px 6px rgba(60, 90, 200, 0.05);
+  transition: transform 0.8s ease, box-shadow 0.8s ease;
+}
+.cjc__card:hover {
+  transform: translateY(-8px);
 }
 
 .cjc__num {
