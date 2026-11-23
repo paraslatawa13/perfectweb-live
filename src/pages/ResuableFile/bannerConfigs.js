@@ -7,7 +7,6 @@ import workImg from "../../assets/images/Work/work-hero.webp";
 import resourcesImg from "../../assets/images/Resources/rs.webp";
 import soundImg from "../../assets/images/AICode/sound-hero.webp";
 
-/* ------------------------------ WORK ------------------------------ */
 export const workBanner = {
   breadcrumb: [
     { label: "Home", to: "/" },
