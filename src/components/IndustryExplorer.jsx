@@ -243,7 +243,6 @@ export default function IndustryExplorer() {
   return (
     <section className="ie-main padd">
       <div className="container ">
-        {/* HEADER */}
         <div className="ie__top">
           <div className="col-lg-6 col-12">
             <p className="goals__badge pb-2">EXPLORE BY INDUSTRY</p>
@@ -270,7 +269,6 @@ export default function IndustryExplorer() {
 
         <hr className="ie__line" />
 
-        {/* MAIN */}
         <div className="ie__main">
           <div className="ie__left" key={`${industryId}-${viewId}-intro`}>
             <span className="ie__tag">{intro.tag}</span>
