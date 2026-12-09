@@ -238,7 +238,9 @@ function Home() {
 
 
         <ConsultationCta />
-        <LazySection>
+
+        
+         <LazySection>
           <section className="trusted-partners padd">
             <div className="container">
               <div className="row align-items-center justify-content-center">
@@ -280,6 +282,7 @@ function Home() {
             </div>
           </section>
         </LazySection>
+
         <LazySection>
           <section className="Testimonialvideosection padd">
             <div className="container">
