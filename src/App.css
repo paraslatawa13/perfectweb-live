@@ -1734,7 +1734,7 @@ footer.styles-module_chatFooter__TGv0P {display: none;}.custom-chat-btn {padding
 .otp-input-group label {font-weight: 500;}.otp-container {width: 100%;}
 .otp-expired-text {color: var(--color-hover);margin: 5px 0 0;}
 .otp-info-message p {text-align: center;color: #FE5F15;margin: 5px 0 0 0;}
-.cookies-text{font-size: 10px;}.cookie-btn-wrapper {display: flex;gap: 10px;justify-content: flex-end;}
+.cookies-text{font-size: 13px;line-height: 1.55;margin: 0 0 8px;color: #e6ecf8 !important;font-weight: 400 !important;}.cookie-btn-wrapper {display: flex;gap: 10px;justify-content: flex-end;}
 .cost .modal-body {min-height: auto;}
 .btn.active {background: var(--color-primary);border-color: var(--color-primary);}
 .about-ah{gap: 30px;}
