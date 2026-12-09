@@ -118,7 +118,7 @@ const styles = {
     fontSize: "clamp(15px, 2.2vw, 18px)",
     lineHeight: 1.7,
     fontWeight: 500,
-    color: "#b9c6e6",
+    color: "#b9c6e6 !important",
   },
   chips: {
     display: "flex",
@@ -152,7 +152,7 @@ const styles = {
     margin: "18px 0 0",
     fontSize: "13px",
     fontWeight: 500,
-    color: "#8394bf",
+    color: "#8394bf !important",
   },
 };
 
@@ -176,10 +176,6 @@ export default function App() {
       <div style={styles.glowBlue} />
 
       <div style={styles.content}>
-        <span style={styles.iconWrap}>
-          <Rocket color="#fff" size={40} strokeWidth={2.2} />
-        </span>
-
         <div>
           <span style={styles.pill}>
             <span style={styles.dot} />
