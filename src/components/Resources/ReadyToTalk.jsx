@@ -53,7 +53,7 @@ export default function ReadyToTalk() {
             Skip the reading list — tell us the situation directly and we’ll
             tell you what fits.
           </p>
-          <Link to="/contact-us" className="rtt__btn">
+          <Link to="/aicoderescue/book" className="rtt__btn">
             Book a consultation <FiArrowRight size={18} />
           </Link>
         </div>

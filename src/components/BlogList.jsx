@@ -101,7 +101,7 @@ export default function BlogList() {
                         />
                       </div>
                       <div className="blogDate">
-                        <p>{new Date(blog.created_at).toLocaleDateString()}</p>
+                        <p>{new Date(blog.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}</p>
                       </div>
                     </div>
 

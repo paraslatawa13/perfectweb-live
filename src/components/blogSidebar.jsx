@@ -66,22 +66,20 @@ export default function BlogSidebar() {
         </div>
       ) : (
         recent.map((b) => (
-          <Link
-            to={`/blog/${b.slug}`}
-            className="larticlesList"
-            key={b.id}
-            style={{
-              textDecoration: "none",
-              display: "block",
-              marginBottom: "20px",
-            }}
-          >
-            <p className="ldate">
-              {new Date(b.created_at).toLocaleDateString()}
-            </p>
-            <p className="ldiscription">{b.title}</p>
-            <span className="readMore">
-              Read More <i className="fa fa-angle-right"></i>
+          <Link to={`/blog/${b.slug}`} className="larticlesList recent-post" key={b.id}>
+            {b.featured_image && (
+              <span className="recent-post__thumb">
+                <img src={b.featured_image} alt="" loading="lazy" />
+              </span>
+            )}
+            <span className="recent-post__body">
+              <span className="ldate">
+                {new Date(b.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}
+              </span>
+              <span className="ldiscription">{b.title}</span>
+              <span className="readMore">
+                Read More <i className="fa fa-angle-right"></i>
+              </span>
             </span>
           </Link>
         ))

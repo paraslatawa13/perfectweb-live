@@ -1,14 +1,16 @@
 import React from "react";
 import { Helmet } from "react-helmet-async";
 
-const defaultImage = "https://perfectwebservices.com/assets/site-logo-BFOW6fmv.svg";
+const defaultImage = "https://perfectwebservices.com/og/default.png";
 
 const MetaHelmet = ({ meta }) => {
   const url = `https://perfectwebservices.com${window.location.pathname}`;
   const title = meta?.meta_title ;
   const description =
     meta?.meta_description;
-  const image = meta?.meta_image || defaultImage;
+  const raw = meta?.meta_image;
+  // Social apps don't show SVG previews, so fall back to the PNG default
+  const image = raw && !/\.svg($|\?)/i.test(raw) ? raw : defaultImage;
 
   return (
     <Helmet>

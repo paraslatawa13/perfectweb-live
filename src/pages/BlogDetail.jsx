@@ -1,10 +1,11 @@
 import { useParams, Link } from "react-router-dom";
 import BlogSidebar from "../components/blogSidebar";
 import { useBlogApi } from "../api/blogs";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Skeleton from "react-loading-skeleton";
 import "react-loading-skeleton/dist/skeleton.css";
 import { Helmet } from "react-helmet-async";
+import "../styles/blog-detail.css";
 
 export default function BlogDetail() {
   const { getBlogbySlug } = useBlogApi();
@@ -13,6 +14,42 @@ export default function BlogDetail() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
   const [headings, setHeadings] = useState([]);
+  const [activeId, setActiveId] = useState("");
+  const [copied, setCopied] = useState(false);
+  const progressRef = useRef(null);
+
+  // Reading progress bar + the section being read in the table of contents
+  useEffect(() => {
+    const onScroll = () => {
+      const el = document.querySelector(".bd-article");
+      if (!el) return;
+      const r = el.getBoundingClientRect();
+      const total = r.height - window.innerHeight;
+      const pct = total > 0 ? Math.min(100, Math.max(0, (-r.top / total) * 100)) : 0;
+      if (progressRef.current) progressRef.current.style.width = `${pct}%`;
+
+      let current = "";
+      for (const h of headings) {
+        const node = document.getElementById(h.id);
+        if (node && node.getBoundingClientRect().top < 160) current = h.id;
+      }
+      setActiveId(current);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [post, headings]);
+
+  // Keep the highlighted item visible inside the table of contents list
+  useEffect(() => {
+    const list = document.querySelector(".bd-toc ol");
+    const item = list?.querySelector("li.is-active");
+    if (!list || !item) return;
+    const top = item.offsetTop - list.offsetTop;
+    if (top < list.scrollTop || top + item.offsetHeight > list.scrollTop + list.clientHeight) {
+      list.scrollTo({ top: top - list.clientHeight / 3, behavior: "smooth" });
+    }
+  }, [activeId]);
 
   useEffect(() => {
     if (!slug) return;
@@ -28,6 +65,17 @@ export default function BlogDetail() {
             blogData.main_content || blogData.meta_description || "";
           const parser = new DOMParser();
           const doc = parser.parseFromString(rawHtml, "text/html");
+
+          // Drop empty paragraphs/line breaks the editor leaves behind
+          const isBlank = (n) =>
+            n && ((n.nodeType === 3 && !n.textContent.trim()) || n.nodeName === "BR");
+          doc.querySelectorAll("p, h2, h3, h4, li").forEach((el) => {
+            // strip leading/trailing <br> and blank text inside the element
+            while (isBlank(el.lastChild)) el.lastChild.remove();
+            while (isBlank(el.firstChild)) el.firstChild.remove();
+            const text = el.textContent.trim(); // trim() also strips non-breaking spaces
+            if (!text && !el.querySelector("img, iframe, video")) el.remove();
+          });
 
           // Extract headings for TOC
           let selector = "h2";
@@ -120,6 +168,16 @@ export default function BlogDetail() {
   const featuredImage =
     post.featured_image || "https://perfectwebservices.com/logo512.png";
   const canonicalUrl = `https://perfectwebservices.com/blog/${post.slug}`;
+  const plainText = (post.main_content || "").replace(/<[^>]+>/g, " ");
+  const readMinutes = Math.max(1, Math.round(plainText.split(/\s+/).filter(Boolean).length / 220));
+  const shareUrl = encodeURIComponent(canonicalUrl);
+  const shareText = encodeURIComponent(post.title || "");
+  const copyLink = () => {
+    navigator.clipboard?.writeText(canonicalUrl).then(() => {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    });
+  };
 
   return (
     <>
@@ -149,74 +207,87 @@ export default function BlogDetail() {
       </Helmet>
 
       {/*  Blog content */}
-      <div className="blogDetail">
+      <div className="bd-progress" aria-hidden="true"><span ref={progressRef} /></div>
+      <div className="blogDetail bd">
         <div className="container">
-          <div className="row">
+          <div className="row g-4 g-lg-5">
             {/* LEFT SIDE */}
-            <div className="col-md-8 col-12">
-              <div className="BlogDetailHeader">
-                <h1>{post.title}</h1>
-              </div>
+            <div className="col-lg-8 col-12">
+              <article className="bd-article">
+                <header className="bd-header">
+                  <Link to="/blog" className="bd-eyebrow">
+                    <i className="fa-solid fa-arrow-left" aria-hidden="true"></i> Blog
+                  </Link>
+                  <h1 className="bd-title">{post.title}</h1>
+                  <div className="bd-meta">
+                    {post.created_at && (
+                      <span><i className="fa-regular fa-calendar" aria-hidden="true"></i>{post.created_at}</span>
+                    )}
+                    <span><i className="fa-regular fa-clock" aria-hidden="true"></i>{readMinutes} min read</span>
+                    {post.author?.name && (
+                      <span><i className="fa-regular fa-user" aria-hidden="true"></i>{post.author.name}</span>
+                    )}
+                  </div>
+                </header>
 
-              <div className="topdateMain">
-                <div className="dateMain">
-                  <i className="fas fa-calendar-check"></i>
-                  {post.created_at && (
-                    <p className="blogDateMain">{post.created_at}</p>
-                  )}
+                {post.featured_image && (
+                  <figure className="bd-hero">
+                    <img src={post.featured_image} alt={post.title} className="img-fluid" />
+                  </figure>
+                )}
+
+                <div
+                  className="blogContent bd-content"
+                  dangerouslySetInnerHTML={{
+                    __html: post.main_content || post.meta_description || "",
+                  }}
+                />
+
+                <div className="bd-share">
+                  <span>Share this article</span>
+                  <div className="bd-share-links">
+                    <a href={`https://www.linkedin.com/sharing/share-offsite/?url=${shareUrl}`} target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn"><i className="fa-brands fa-linkedin-in"></i></a>
+                    <a href={`https://x.com/intent/tweet?url=${shareUrl}&text=${shareText}`} target="_blank" rel="noopener noreferrer" aria-label="Share on X"><i className="fa-brands fa-x-twitter"></i></a>
+                    <a href={`https://www.facebook.com/sharer/sharer.php?u=${shareUrl}`} target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook"><i className="fa-brands fa-facebook-f"></i></a>
+                    <a href={`https://wa.me/?text=${shareText}%20${shareUrl}`} target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp"><i className="fa-brands fa-whatsapp"></i></a>
+                    <button type="button" onClick={copyLink} aria-label="Copy link">
+                      <i className={copied ? "fa-solid fa-check" : "fa-solid fa-link"}></i>
+                    </button>
+                  </div>
                 </div>
-                <hr />
-              </div>
 
-              {post.featured_image && (
-                <div className="BlogDetailMain">
-                  <img
-                    src={post.featured_image}
-                    alt={post.title}
-                    className="img-fluid"
-                  />
-                </div>
-              )}
-
-              <div
-                className="blogContent"
-                dangerouslySetInnerHTML={{
-                  __html: post.main_content || post.meta_description || "",
-                }}
-              />
+                <aside className="bd-cta">
+                  <div>
+                    <h2>Planning a project like this?</h2>
+                    <p>Talk it through with our team. We’ll tell you what it takes, what it costs, and where to start.</p>
+                  </div>
+                  <Link to="/aicoderescue/book" className="bd-cta-btn">
+                    Book a consultation <i className="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                  </Link>
+                </aside>
+              </article>
             </div>
 
             {/* RIGHT SIDE */}
-            <div className="col-md-4 col-12">
-              <aside className="blogSidebar">
-                <div className="blogSidebarinner">
-                  <div className="sidebarheader">
-                    <h2>Table of Contents</h2>
-                    <hr />
-                  </div>
-
-                  {headings.length > 0 ? (
-                    <ol className="toc-list">
-                      {headings.map((heading) => (
-                        <li
-                          key={heading.id}
-                          style={{
-                            marginBottom: "8px",
-                            marginLeft: heading.level === "h3" ? "15px" : "0",
-                          }}
-                        >
-                          <a className="tocinnerlist" href={`#${heading.id}`}>
-                            {heading.text}
+            <div className="col-lg-4 col-12">
+              <aside className="blogSidebar bd-sidebar">
+                {headings.length > 0 && (
+                  <nav className="bd-toc" aria-label="Table of contents">
+                    <h2>In this article</h2>
+                    <ol>
+                      {headings.map((heading, i) => (
+                        <li key={heading.id} className={activeId === heading.id ? "is-active" : ""}>
+                          <a href={`#${heading.id}`}>
+                            <span className="bd-toc-num">{String(i + 1).padStart(2, "0")}</span>
+                            <span>{heading.text.replace(/^\s*\d+[.)]\s*/, "")}</span>
                           </a>
                         </li>
                       ))}
                     </ol>
-                  ) : (
-                    <p className="nodatafound">No data found.</p>
-                  )}
-                </div>
+                  </nav>
+                )}
 
-                <div className="latestAriticles">
+                <div className="latestAriticles bd-recent">
                   <BlogSidebar />
                 </div>
               </aside>

@@ -1,3 +1,10 @@
+# All crawlers, including AI search and answer engines
+# (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot,
+# PerplexityBot, Google-Extended), may read and cite the public site.
 User-agent: *
+Allow: /
 Disallow: /wp-admin/
+Disallow: /pws_admin/
+Disallow: /booking/manage/
+
 Sitemap: https://perfectwebservices.com/sitemap.xml

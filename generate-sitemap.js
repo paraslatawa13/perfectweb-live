@@ -28,7 +28,7 @@ async function generateSitemap() {
       "/hire-a-web-designer",
       "/hire-mobile-app-developer",
       "/hire-ios-app-developers",
-      "/case-study",
+      "/case-studies",
       "/web-development-services",
       "/custom-wordpress-development-services",
       "/shopify-website-development-services",
@@ -48,6 +48,16 @@ async function generateSitemap() {
       "/real-estate-web-solutions-dubai",
       "/seo-for-plumbers",
       "/product-cost-calculator",
+      "/hire-ui-ux-designer",
+      "/hire-android-app-developer",
+      "/career",
+      "/affordable-development-solutions",
+      "/solutions",
+      "/capabilities",
+      "/b2b-partners",
+      "/work",
+      "/resources",
+      "/aicoderescue",
     ];
 
     const today = new Date().toISOString();

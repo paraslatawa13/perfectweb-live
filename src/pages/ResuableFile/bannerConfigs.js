@@ -54,7 +54,7 @@ export const resourcesBanner = {
   title: "Start smaller, whenever ",
   highlight: "you want",
   description:
-    "Not every visit needs to end in a call. Read something, watch something, or get one useful email a month â€” the consultation is here when youâ€™re ready.",
+    "Not every visit needs to end in a call. Read something, watch something, or get one useful email a month — the consultation is here when you’re ready.",
   image: { src: resourcesImg, alt: "Woman working on a laptop", variant: "cutout" },
   accent: "#2347ff",
   background: "linear-gradient(100deg, #f6f8ff 0%, #f1f5ff 55%, #e9efff 100%)",

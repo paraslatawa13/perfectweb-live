@@ -49,7 +49,7 @@ export default function ConsultationCta() {
             Read, watch, or ask a quick question first the consultation is here
             whenever you are.
           </p>
-          <Link to="/contact" className="cta__btn">
+          <Link to="/aicoderescue/book" className="cta__btn">
             Book a consultation
             <ArrowRight size={16} />
           </Link>

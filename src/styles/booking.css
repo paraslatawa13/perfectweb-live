@@ -39,7 +39,7 @@
 .bk-eyebrow { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--bk-orange); background: var(--bk-orange-50); padding: 5px 10px; border-radius: 999px; margin-bottom: 14px; }
 .bk-summary-head { display: flex; align-items: center; gap: 14px; }
 .bk-summary-icon { flex: none; width: 54px; height: 54px; border-radius: 14px; display: grid; place-items: center; background: rgba(255, 255, 255, .1); color: #ffb88a; }
-.bk-summary-desc { margin: 14px 0 18px; font-size: 14.5px; line-height: 1.6; color: #c9d5ee; }
+.bk-summary-desc { margin: 14px 0 18px; font-size: 14.5px; line-height: 1.6; color: #c9d5ee !important; }
 
 .bk-pkg-switch { display: grid; gap: 8px; margin-bottom: 18px; }
 .bk-pkg-switch button { text-align: left; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .14); color: #e6ecf8; border-radius: 10px; padding: 10px 14px; font-size: 13.5px; font-weight: 600; cursor: pointer; transition: all .15s; }
@@ -58,7 +58,7 @@
 .bk-price { display: flex; align-items: baseline; justify-content: space-between; border-top: 1px solid rgba(255, 255, 255, .14); padding-top: 16px; }
 .bk-price span { font-size: 14px; color: #c9d5ee; }
 .bk-price strong { font-size: 30px; color: #fff; font-family: "Ubuntu", sans-serif; }
-.bk-policy { font-size: 12.5px; color: #a9b8d8; margin: 10px 0 0; line-height: 1.5; }
+.bk-policy { font-size: 12.5px; color: #c3cfe6 !important; margin: 10px 0 0; line-height: 1.5; }
 
 /* Main card */
 .bk-card { background: #fff; border: 1px solid var(--bk-border); border-radius: 22px; padding: 30px; box-shadow: 0 12px 34px rgba(40, 70, 140, .08); }

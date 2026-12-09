@@ -1,0 +1,38 @@
+# Perfect Web Services
+
+> Perfect Web Services is a web, software and AI development company based in Mohali (Sahibzada Ajit Singh Nagar), Punjab, India, serving clients worldwide. We design and build websites, web apps and mobile apps, set up automation and AI agents, run digital marketing, and rescue software that AI coding tools left unfinished.
+
+Contact: contact@perfectwebservices.com · +91-8264958742
+
+## Main pages
+- [Home](https://perfectwebservices.com/): overview of services and results
+- [Solutions](https://perfectwebservices.com/solutions): build something new, or make what you already run work better
+- [Capabilities](https://perfectwebservices.com/capabilities): websites, web apps, mobile apps, AI agents, automation and machine learning, explained in plain terms
+- [AI Code Rescue](https://perfectwebservices.com/aicoderescue): review, debugging and completion of software built with Cursor, Claude, Copilot, Gemini and similar tools; paid audit, stabilization and production packages
+- [For B2B partners](https://perfectwebservices.com/b2b-partners): white-label engineering for agencies and consultancies
+- [Work](https://perfectwebservices.com/work): case studies by industry
+- [Resources](https://perfectwebservices.com/resources): guides, webinars and newsletter
+- [Product cost calculator](https://perfectwebservices.com/product-cost-calculator): estimate a software project's cost
+- [Contact](https://perfectwebservices.com/contact-us)
+
+## Services
+- [Web development](https://perfectwebservices.com/web-development-services)
+- [Web design](https://perfectwebservices.com/web-design-services)
+- [UI/UX design](https://perfectwebservices.com/ui-ux-design-services)
+- [Mobile app development](https://perfectwebservices.com/mobile-app-development-services)
+- [iOS app development](https://perfectwebservices.com/ios-app-development-services)
+- [Android app development](https://perfectwebservices.com/android-app-development-services)
+- [Custom WordPress development](https://perfectwebservices.com/custom-wordpress-development-services)
+- [Shopify development](https://perfectwebservices.com/shopify-website-development-services)
+- [CMS development](https://perfectwebservices.com/cms-development-services)
+- [Custom API development](https://perfectwebservices.com/custom-api-development-services)
+- [Website maintenance](https://perfectwebservices.com/website-maintenance-services)
+- [Digital marketing](https://perfectwebservices.com/affordable-digital-marketing-services)
+- [SEO](https://perfectwebservices.com/expert-seo-services)
+- [PPC](https://perfectwebservices.com/ppc-marketing-services)
+- [Social media](https://perfectwebservices.com/smo-services)
+
+## Optional
+- [Blog](https://perfectwebservices.com/blog)
+- [Case studies](https://perfectwebservices.com/case-studies)
+- [Careers](https://perfectwebservices.com/career)
