@@ -5570,3 +5570,11 @@ section.FreeFirstLook-Section.padd {
   .recent-post {flex-direction: column;}
   .recent-post__thumb {width: 100%;height: 120px;}
 }
+
+/* Newsletter form result message + anchor offset under the sticky header */
+.newsletter-anchor {scroll-margin-top: 90px;}
+.news-card__form {flex-wrap: wrap;}
+.news-card__btn:disabled {opacity: .7;cursor: wait;}
+.news-card__msg {flex-basis: 100%;display: flex;align-items: center;gap: 8px;margin: 10px 0 0;font-size: 14px;font-weight: 600 !important;}
+.news-card__msg.is-ok {color: #16a34a !important;}
+.news-card__msg.is-error {color: #dc2626 !important;}

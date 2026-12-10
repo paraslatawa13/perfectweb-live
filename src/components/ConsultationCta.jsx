@@ -28,7 +28,7 @@ const resources = [
     title: "Field notes",
     text: "One useful email a month on shipped software and automation well.",
     cta: "Subscribe",
-    link: "/newsletter",
+    link: "/resources#newsletter",
   },
 ];
 
