@@ -8,45 +8,104 @@
 <!--
   Welcome email for new newsletter subscribers (Brevo).
   Paste into Brevo: Templates > New template > "Paste your code".
-  {{ unsubscribe }} and {{ mirror }} are Brevo placeholders: leave them as they are.
+  {{ unsubscribe }} is a Brevo placeholder: leave it as it is.
 -->
+<style>
+  @media only screen and (max-width:620px){
+    .px{padding-left:24px !important;padding-right:24px !important;}
+    .h1{font-size:22px !important;}
+  }
+</style>
 </head>
-<body style="margin:0;padding:0;background:#ffffff;">
+<body style="margin:0;padding:0;background:#f3f5f9;">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;">Thanks for signing up. Here's what to expect from us.</div>
 
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#ffffff;">
-<tr><td align="center" style="padding:32px 18px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f3f5f9;">
+<tr><td align="center" style="padding:32px 12px;">
 
-  <table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:560px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;color:#222222;">
+  <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#ffffff;border:1px solid #e4e8f0;border-radius:10px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#2b3445;">
 
-    <tr><td style="padding:0 0 26px;">
-      <a href="https://perfectwebservices.com/"><img src="https://perfectwebservices.com/sitelogo.png" width="130" alt="Perfect Web Services" style="display:block;border:0;width:130px;height:auto;"></a>
+    <!-- Brand bar -->
+    <tr><td style="font-size:0;line-height:0;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+        <td width="82%" height="4" bgcolor="#295199" style="background:#295199;font-size:0;line-height:0;">&nbsp;</td>
+        <td width="18%" height="4" bgcolor="#fe5f15" style="background:#fe5f15;font-size:0;line-height:0;">&nbsp;</td>
+      </tr></table>
     </td></tr>
 
-    <tr><td>
+    <!-- Logo -->
+    <tr><td class="px" style="padding:28px 44px 0;">
+      <a href="https://perfectwebservices.com/"><img src="https://perfectwebservices.com/sitelogo.png" width="140" alt="Perfect Web Services" style="display:block;border:0;width:140px;height:auto;"></a>
+    </td></tr>
+
+    <!-- Letter -->
+    <tr><td class="px" style="padding:30px 44px 8px;font-size:15px;line-height:1.7;">
+      <h1 class="h1" style="margin:0 0 18px;font-size:24px;line-height:1.3;color:#16213a;font-weight:bold;">Thanks for subscribing</h1>
+
       <p style="margin:0 0 16px;">Hi,</p>
-
-      <p style="margin:0 0 16px;">Thanks for signing up on our website.</p>
-
       <p style="margin:0 0 16px;">I'm Shyam from Perfect Web Services. We're a team in Mohali, India, and we build websites, web and mobile apps, and help companies put automation and AI to work.</p>
-
-      <p style="margin:0 0 16px;">Every month or so I'll send you something useful from our client work: what helped, what didn't, and what we'd do differently next time. I'll keep it short and only write when there's something worth saying.</p>
-
-      <p style="margin:0 0 16px;">If you'd like to look around in the meantime, our <a href="https://perfectwebservices.com/blog" style="color:#295199;">blog</a> and <a href="https://perfectwebservices.com/case-studies" style="color:#295199;">case studies</a> are a good place to start.</p>
-
-      <p style="margin:0 0 24px;">And if you're working on something right now (a website, an app, or a project built with AI tools that isn't quite working), just reply to this email. It comes straight to me.</p>
-
-      <p style="margin:0 0 4px;">Thanks,</p>
-      <p style="margin:0;"><strong>Shyam Singh</strong><br>
-      <span style="color:#555555;">Perfect Web Services</span><br>
-      <a href="https://perfectwebservices.com/" style="color:#295199;">perfectwebservices.com</a> <span style="color:#999999;">&middot;</span> <span style="color:#555555;">+91-8264958742</span></p>
+      <p style="margin:0 0 16px;">Every month or so I'll send you something useful from our client work: what helped, what didn't, and what we'd do differently next time. Short, and only when there's something worth saying.</p>
     </td></tr>
 
-    <tr><td style="padding:34px 0 0;">
-      <div style="border-top:1px solid #e6e6e6;padding-top:14px;font-size:12px;line-height:1.6;color:#999999;">
-        You're getting this because you subscribed on perfectwebservices.com.
-        <a href="{{ unsubscribe }}" style="color:#999999;">Unsubscribe</a>
-      </div>
+    <!-- Start here -->
+    <tr><td class="px" style="padding:8px 44px 4px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #e4e8f0;border-radius:8px;">
+        <tr><td style="padding:14px 20px 4px;font-size:12px;font-weight:bold;letter-spacing:.8px;text-transform:uppercase;color:#8790a3;">A good place to start</td></tr>
+
+        <tr><td style="padding:10px 20px;border-bottom:1px solid #eef1f6;">
+          <a href="https://perfectwebservices.com/blog" style="text-decoration:none;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+              <td style="font-size:15px;line-height:1.5;"><strong style="color:#295199;">Blog</strong><br><span style="font-size:13px;color:#6b7487;">Articles on development, design, SEO and AI</span></td>
+              <td align="right" width="24" style="font-size:18px;color:#295199;">&rsaquo;</td>
+            </tr></table>
+          </a>
+        </td></tr>
+
+        <tr><td style="padding:10px 20px;border-bottom:1px solid #eef1f6;">
+          <a href="https://perfectwebservices.com/case-studies" style="text-decoration:none;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+              <td style="font-size:15px;line-height:1.5;"><strong style="color:#295199;">Case studies</strong><br><span style="font-size:13px;color:#6b7487;">What clients needed and how we built it</span></td>
+              <td align="right" width="24" style="font-size:18px;color:#295199;">&rsaquo;</td>
+            </tr></table>
+          </a>
+        </td></tr>
+
+        <tr><td style="padding:10px 20px 14px;">
+          <a href="https://perfectwebservices.com/aicoderescue" style="text-decoration:none;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+              <td style="font-size:15px;line-height:1.5;"><strong style="color:#295199;">AI Code Rescue</strong><br><span style="font-size:13px;color:#6b7487;">For apps built with AI tools that don't quite work yet</span></td>
+              <td align="right" width="24" style="font-size:18px;color:#295199;">&rsaquo;</td>
+            </tr></table>
+          </a>
+        </td></tr>
+      </table>
+    </td></tr>
+
+    <!-- Reply + signature -->
+    <tr><td class="px" style="padding:24px 44px 34px;font-size:15px;line-height:1.7;">
+      <p style="margin:0 0 22px;">If you're working on something right now, just reply to this email and tell me about it. It comes straight to me.</p>
+
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+        <td valign="middle" width="46" style="padding-right:12px;">
+          <div style="width:44px;height:44px;border-radius:22px;background:#295199;color:#ffffff;font-size:18px;font-weight:bold;line-height:44px;text-align:center;">S</div>
+        </td>
+        <td valign="middle" style="font-size:14px;line-height:1.45;">
+          <strong style="color:#16213a;font-size:15px;">Shyam Singh</strong><br>
+          <span style="color:#6b7487;">Perfect Web Services</span>
+        </td>
+      </tr></table>
+    </td></tr>
+
+    <!-- Footer -->
+    <tr><td class="px" style="padding:20px 44px 24px;background:#f8f9fc;border-top:1px solid #e4e8f0;font-size:12px;line-height:1.7;color:#8790a3;">
+      <p style="margin:0 0 8px;">
+        <a href="https://www.linkedin.com/company/perfect-web-services/" style="color:#295199;text-decoration:none;font-weight:bold;">LinkedIn</a> &nbsp;&middot;&nbsp;
+        <a href="https://www.instagram.com/perfect_web_services/" style="color:#295199;text-decoration:none;font-weight:bold;">Instagram</a> &nbsp;&middot;&nbsp;
+        <a href="https://www.facebook.com/perfectwebservices" style="color:#295199;text-decoration:none;font-weight:bold;">Facebook</a> &nbsp;&middot;&nbsp;
+        <a href="https://x.com/PerfectWebServ1" style="color:#295199;text-decoration:none;font-weight:bold;">X</a>
+      </p>
+      <p style="margin:0 0 4px;">Perfect Web Services &middot; Mohali, Punjab, India &middot; +91-8264958742</p>
+      <p style="margin:0;">You're getting this because you subscribed on <a href="https://perfectwebservices.com/" style="color:#8790a3;">perfectwebservices.com</a>. <a href="{{ unsubscribe }}" style="color:#8790a3;">Unsubscribe</a></p>
     </td></tr>
 
   </table>
