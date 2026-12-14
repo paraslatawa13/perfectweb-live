@@ -9,7 +9,7 @@ const goals = [
     description:
       "A new website, app, or an online business from scratch — grocery, food delivery, marketplace, or a fresh digital product.",
     cta: "See build paths",
-    href: "/web-development-services",
+    href: "/solutions#start-something-new",
     icon: Plus,
   },
   {
@@ -19,7 +19,7 @@ const goals = [
     description:
       "Automate repeatable work, get more out of your data, or bring AI into a product you already run.",
     cta: "See operations paths",
-    href: "/affordable-digital-marketing-services",
+    href: "/solutions#run-things-better",
     icon: Settings,
   },
   {
@@ -29,7 +29,7 @@ const goals = [
     description:
       "Cursor, Copilot or Claude got you most of the way, then stalled — we take over the code and finish it properly.",
     cta: "Get it reviewed",
-    href: "/website-maintenance-services",
+    href: "/aicoderescue",
     icon: AlertTriangle,
   },
   {
@@ -39,7 +39,7 @@ const goals = [
     description:
       "You're technical — you want the architecture, stack, delivery process and security posture, not the pitch.",
     cta: "Go to technical hub",
-    href: "/case-studies",
+    href: "/b2b-partners",
     icon: ScanLine,
   },
 ];

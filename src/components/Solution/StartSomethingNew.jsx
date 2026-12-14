@@ -30,7 +30,7 @@ const cards = [
 
 export default function StartSomethingNew() {
   return (
-    <section className="start-container padd">
+    <section className="start-container padd" id="start-something-new">
       <div className="inner-solution container">
         <h2 className="title">
           Start something <span>new</span>

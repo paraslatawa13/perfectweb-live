@@ -27,9 +27,14 @@ const CookieConsentApp = () => {
         padding: "15px",
         display: "block",
         alignItems: "center",
-        width: "600px",
-        margin: "0 auto",
-        borderRadius: "8px",
+        width: "calc(100% - 24px)",
+        maxWidth: "600px",
+        left: "12px",
+        bottom: "12px",
+        margin: 0,
+        borderRadius: "12px",
+        boxShadow: "0 18px 40px -12px rgba(0, 0, 0, 0.45)",
+        zIndex: 9999,
       }}
       buttonWrapperClasses="cookie-btn-wrapper"
       buttonText="Accept"
@@ -59,7 +64,7 @@ const CookieConsentApp = () => {
         about the cookies we use, see our{" "}
         <Link
           to="/privacy-policy"
-          style={{ color: "#ffd700", fontSize: "10px" }}
+          style={{ color: "#ffd700", fontWeight: 600 }}
         >
           Privacy Policy
         </Link>.

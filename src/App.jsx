@@ -6,6 +6,7 @@ import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import ScrollToTop from "./reusablecomponents/ScrollToTop";
+import ScrollToHash from "./components/ScrollToHash";
 import RouteMeta from "./reusablecomponents/RouteMeta";
 import  CookieConsent  from './components/CookieConsent'
 
@@ -80,6 +81,7 @@ function App() {
     <>
            {/* <AutoModal /> */}
             <Header />
+            <ScrollToHash />
             <ScrollToTop />
             <RouteMeta />
             <Routes>

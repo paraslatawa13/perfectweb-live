@@ -1734,7 +1734,7 @@ footer.styles-module_chatFooter__TGv0P {display: none;}.custom-chat-btn {padding
 .otp-input-group label {font-weight: 500;}.otp-container {width: 100%;}
 .otp-expired-text {color: var(--color-hover);margin: 5px 0 0;}
 .otp-info-message p {text-align: center;color: #FE5F15;margin: 5px 0 0 0;}
-.cookies-text{font-size: 10px;}.cookie-btn-wrapper {display: flex;gap: 10px;justify-content: flex-end;}
+.cookies-text{font-size: 13px;line-height: 1.55;margin: 0 0 8px;color: #e6ecf8 !important;font-weight: 400 !important;}.cookie-btn-wrapper {display: flex;gap: 10px;justify-content: flex-end;}
 .cost .modal-body {min-height: auto;}
 .btn.active {background: var(--color-primary);border-color: var(--color-primary);}
 .about-ah{gap: 30px;}
@@ -2091,6 +2091,10 @@ footer.styles-module_chatFooter__TGv0P {display: none;}.custom-chat-btn {padding
 
 /* ---------- Resources  ---------- */
 /* ---------- Resources GuidSection ---------- */
+
+.guides {
+  scroll-margin-top: 110px;
+}
 
 .guides__head {
   display: flex;
@@ -5518,12 +5522,21 @@ section.FreeFirstLook-Section.padd {
   }
 
   .news-card__field {
-    border-radius: 6px;
+    flex: none;
+    width: 100%;
+    height: 50px;
+    border-radius: 8px;
+  }
+
+  .news-card__field input {
+    font-size: 16px; /* 16px stops iPhones zooming in on focus */
   }
 
   .news-card__btn {
+    width: 100%;
+    height: 50px;
     justify-content: center;
-    border-radius: 6px;
+    border-radius: 8px;
   }
 
   .webinar-card {
@@ -5570,3 +5583,11 @@ section.FreeFirstLook-Section.padd {
   .recent-post {flex-direction: column;}
   .recent-post__thumb {width: 100%;height: 120px;}
 }
+
+/* Newsletter form result message + anchor offset under the sticky header */
+.newsletter-anchor {scroll-margin-top: 90px;}
+.news-card__form {flex-wrap: wrap;}
+.news-card__btn:disabled {opacity: .7;cursor: wait;}
+.news-card__msg {flex-basis: 100%;display: flex;align-items: center;gap: 8px;margin: 10px 0 0;font-size: 14px;font-weight: 600 !important;}
+.news-card__msg.is-ok {color: #16a34a !important;}
+.news-card__msg.is-error {color: #dc2626 !important;}

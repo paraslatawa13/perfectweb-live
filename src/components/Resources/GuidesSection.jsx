@@ -40,7 +40,7 @@ const guides = [
 
 export default function GuidesSection() {
   return (
-    <section className="guides ">
+    <section className="guides " id="guides">
       <div className="guides__inner container">
         <div className="guides__head">
           <div>

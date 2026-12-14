@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 
 import PageBanner from "../pages/ResuableFile/Reusable";
 import { resourcesBanner } from "../pages/ResuableFile/bannerConfigs";
@@ -9,6 +11,28 @@ import LazySection from "../components/LazySection";
 
 
 export default function Resources() {
+  const { hash } = useLocation();
+  useEffect(() => {
+    if (!hash) return;
+    const go = (behavior) => document.querySelector(hash)?.scrollIntoView({ behavior, block: "start" });
+    const timers = [
+      setTimeout(() => go("smooth"), 400),
+      setTimeout(() => go("instant"), 1500),
+      setTimeout(() => go("instant"), 3000),
+    ];
+    const stop = () => timers.forEach(clearTimeout);
+    const opts = { once: true, passive: true };
+    window.addEventListener("wheel", stop, opts);
+    window.addEventListener("touchstart", stop, opts);
+    window.addEventListener("keydown", stop, opts);
+    return () => {
+      stop();
+      window.removeEventListener("wheel", stop);
+      window.removeEventListener("touchstart", stop);
+      window.removeEventListener("keydown", stop);
+    };
+  }, [hash]);
+
   return (
     <>
       <PageBanner {...resourcesBanner} />
@@ -25,11 +49,13 @@ export default function Resources() {
         </section>
       </LazySection>
 
-      <LazySection>
-        <section className=" Newsletter-Section padd pt-0">
-          <NewsletterSection />
-        </section>
-      </LazySection>
+      <div id="newsletter" className="newsletter-anchor">
+        <LazySection>
+          <section className=" Newsletter-Section padd pt-0">
+            <NewsletterSection source="resources" />
+          </section>
+        </LazySection>
+      </div>
 
       <LazySection>
         <section className=" ReadyToTalk-Section ">

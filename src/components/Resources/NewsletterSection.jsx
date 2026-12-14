@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-import { FiMail, FiArrowRight } from "react-icons/fi";
+import { FiMail, FiArrowRight, FiCheckCircle, FiAlertCircle } from "react-icons/fi";
+import { useContactFormApi } from "../../api/contactForm";
 
 const newsletter = {
   heading: "Newsletter",
@@ -30,16 +31,34 @@ function PaperPlane() {
   );
 }
 
-export default function NewsletterSection({ onSubscribe }) {
+export default function NewsletterSection({ source = "resources" }) {
   const [email, setEmail] = useState("");
+  const [status, setStatus] = useState("idle"); // idle | sending | done | error
+  const [message, setMessage] = useState("");
+  const { postSubscribeForm } = useContactFormApi();
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    if (!email.trim()) return;
+    const value = email.trim();
+    if (!value || status === "sending") return;
 
-    if (onSubscribe) onSubscribe(email.trim());
-
-    setEmail("");
+    setStatus("sending");
+    setMessage("");
+    try {
+      const res = await postSubscribeForm({ email_address: value, source });
+      setStatus("done");
+      setMessage(res?.message || "Thanks for subscribing!");
+      setEmail("");
+    } catch (err) {
+      setStatus("error");
+      const data = err?.response?.data;
+      setMessage(
+        data?.errors?.email_address?.[0] ||
+          (err?.response?.status === 429
+            ? "Too many attempts. Please try again in a minute."
+            : data?.message || "Something went wrong. Please try again.")
+      );
+    }
   };
 
   return (
@@ -69,14 +88,20 @@ export default function NewsletterSection({ onSubscribe }) {
               <input
                 type="email"
                 value={email}
-                onChange={(e) => setEmail(e.target.value)}
+                onChange={(e) => { setEmail(e.target.value); if (status !== "sending") { setStatus("idle"); setMessage(""); } }}
+                aria-label="Email address"
                 placeholder={newsletter.placeholder}
                 required
               />
             </label>
-            <button type="submit" className="news-card__btn">
-              {newsletter.cta} <FiArrowRight size={16} />
+            <button type="submit" className="news-card__btn" disabled={status === "sending"}>
+              {status === "sending" ? "Subscribing…" : newsletter.cta} <FiArrowRight size={16} />
             </button>
+            {message && (
+              <p className={`news-card__msg ${status === "done" ? "is-ok" : "is-error"}`} role="status" aria-live="polite">
+                {status === "done" ? <FiCheckCircle size={16} /> : <FiAlertCircle size={16} />} {message}
+              </p>
+            )}
           </form>
 
           <div className="news-card__visual" aria-hidden="true">

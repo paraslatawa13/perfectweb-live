@@ -29,7 +29,7 @@ const items = [
 
 export default function RunThingsBetter() {
     return (
-        <section className="run-container padd">
+        <section className="run-container padd" id="run-things-better">
             <div className="inner-solution inner container">
                 <div className="left">
                     <h2 className="title">

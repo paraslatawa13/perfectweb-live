@@ -1,9 +1,8 @@
-import React, { lazy, Suspense } from "react";
+import React, { lazy, Suspense, useEffect } from "react";
 import "../App.css";
 import "../Responsive-App.css";
 import Typewriter from "../components/Typewriter";
 import LazySection from "../components/LazySection";
-import Loader from '../components/Loader';
 import { Link } from "react-router-dom";
 import { useMeta } from "../hooks/useMeta";
 import MetaHelmet from "../reusablecomponents/MetaHelmet";
@@ -17,7 +16,6 @@ import { CiSettings } from "react-icons/ci";
 
 
 
-// Lazy loaded components (below-the-fold / heavy)
 const GrowYourBusiness = lazy(() => import("../components/GrowYourBusiness"));
 const ContactForm = lazy(() => import("../components/contactUs"));
 const TrustedLogos = lazy(() => import("../components/TrustedLogos"));
@@ -27,6 +25,19 @@ const StackServicesComponent = lazy(() => import("../components/StackServicesCom
 const GoalsSection = lazy(() => import("../components/GoalsSection"));
 const IndustryExplorer = lazy(() => import("../components/IndustryExplorer"));
 const ConsultationCta = lazy(() => import("../components/ConsultationCta"));
+
+const preloadSections = () =>
+  Promise.all([
+    import("../components/GrowYourBusiness"),
+    import("../components/StackServicesComponent"),
+    import("../components/GoalsSection"),
+    import("../components/IndustryExplorer"),
+    import("../components/ConsultationCta"),
+    import("../components/TrustedLogos"),
+    import("../components/TestimonialCarousel"),
+    import("../components/TestimonialVideoCarousel"),
+    import("../components/contactUs"),
+  ]).catch(() => {});
 
 
 // Keep small/critical assets/components imported normally
@@ -86,6 +97,20 @@ const techLogos = [
 function Home() {
   const { meta } = useMeta();
   const { postContactForm } = useContactFormApi();
+
+  useEffect(() => {
+    const idle = window.requestIdleCallback || ((cb) => setTimeout(cb, 1200));
+    const id = idle(() =>
+      preloadSections().then(() => {
+        window.__lazySectionsShown = true;
+        window.dispatchEvent(new Event("lazysections:show"));
+      })
+    );
+    return () => {
+      window.__lazySectionsShown = false;
+      return window.cancelIdleCallback ? window.cancelIdleCallback(id) : clearTimeout(id);
+    };
+  }, []);
   return (
     <>
       <MetaHelmet meta={meta} />
@@ -211,7 +236,7 @@ function Home() {
         </div>
       </section>
 
-      <Suspense >
+      <Suspense fallback={null}>
         <LazySection>
           <GrowYourBusiness
             buttonText="Get a Free Quote"
@@ -233,13 +258,14 @@ function Home() {
           </section>
         </LazySection>
 
-        <IndustryExplorer />
+        <LazySection>
+          <IndustryExplorer />
+        </LazySection>
 
-
-        <ConsultationCta />
-
-        
-         <LazySection>
+        <LazySection minHeight={420}>
+          <ConsultationCta />
+        </LazySection>
+        <LazySection>
           <section className="trusted-partners padd">
             <div className="container">
               <div className="row align-items-center justify-content-center">

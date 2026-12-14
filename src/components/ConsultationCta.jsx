@@ -12,7 +12,7 @@ const resources = [
     title: "AI for operations teams",
     text: "A short, practical read on where automation actually pays off.",
     cta: "Get The Guide",
-    link: "/guides/ai-for-operations",
+    link: "/resources#guides",
   },
   {
     tag: "Webinar",
@@ -28,7 +28,7 @@ const resources = [
     title: "Field notes",
     text: "One useful email a month on shipped software and automation well.",
     cta: "Subscribe",
-    link: "/newsletter",
+    link: "/resources#newsletter",
   },
 ];
 
