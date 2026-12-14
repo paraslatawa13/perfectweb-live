@@ -39,7 +39,7 @@ const servicesData = [
     description:
       "Workflows and AI agents that take on multi-step work — follow-ups, triage, reporting — and hand off to your team where judgment is needed. Add RAG, and they answer from your own documents, with sources.",
     cta: "See Agentic AI",
-    link: "/capabilities",
+    link: "/capabilities#agentic-ai-rag",
     img: digitalMarketing,
     rightImg: service3,
   },
@@ -49,7 +49,7 @@ const servicesData = [
     description:
       "Models trained on your data to predict demand, recommend, match, score risk and personalize — with deep learning where images, text or speech are involved.",
     cta: "See ML Services",
-    link: "/capabilities",
+    link: "/capabilities#machine-learning",
     img: appDevelopement,
     rightImg: service4,
   },

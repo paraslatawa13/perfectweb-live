@@ -166,7 +166,7 @@ function Home() {
 
                 <div className="animated-content">
                   <div className="top bounce">
-                    <Link to="/web-development-services" className="rescue-notification">
+                    <div className="rescue-notification">
                       <span className="notification-icon">
                         <LiaHandshake />
                       </span>
@@ -178,11 +178,11 @@ function Home() {
                         <br />
                         a partner
                       </span>
-                    </Link>
+                    </div>
                   </div>
 
                   <div className="right bounce">
-                    <Link to="/web-development-services" className="rescue-notification">
+                    <div className="rescue-notification">
                       <span className="notification-icon">
                         <CiSettings />
                       </span>
@@ -194,11 +194,11 @@ function Home() {
                         <br />
                         better
                       </span>
-                    </Link>
+                    </div>
                   </div>
 
                   <div className="toper bounce">
-                    <Link to="/web-development-services" className="rescue-notification">
+                    <div className="rescue-notification">
                       <span className="notification-icon">
                         <GoZap />
                       </span>
@@ -210,11 +210,11 @@ function Home() {
                         <br />
                         something new
                       </span>
-                    </Link>
+                    </div>
                   </div>
 
                   <div className="left bounce">
-                    <Link to="/web-development-services" className="rescue-notification">
+                    <div className="rescue-notification">
                       <span className="notification-icon">
                         <GrCircleAlert />
                       </span>
@@ -226,7 +226,7 @@ function Home() {
                         <br />
                         stuck AI project
                       </span>
-                    </Link>
+                    </div>
                   </div>
 
                 </div>
