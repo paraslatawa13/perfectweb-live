@@ -90,7 +90,6 @@ function Home() {
     <>
       <MetaHelmet meta={meta} />
 
-      {/* HERO SECTION (keep eager) */}
       <section className="hero-section">
         <div className="container">
           <div className="row align-items-center">
@@ -212,7 +211,7 @@ function Home() {
         </div>
       </section>
 
-      <Suspense fallback={<Loader />}>
+      <Suspense >
         <LazySection>
           <GrowYourBusiness
             buttonText="Get a Free Quote"

@@ -19,7 +19,7 @@ const servicesData = [
     description:
       "A ten-year engineering partner for web, mobile, automation and AI - and an AI-accelerated way of building, so your product ships faster and costs less to get there.",
     cta: "Get your code reviewed",
-    link: "/web-development-services",
+    link: "/aicoderescue",
     img: webDevelopment,
     rightImg: service1,
   },
@@ -29,7 +29,7 @@ const servicesData = [
     description:
       "We build with the same AI tools - deliberately, with our own process wrapped around them so you get something fast to ship, cheaper to build, and easy to extend later.",
     cta: "See how we build",
-    link: "/ui-ux-design-services",
+    link: "/b2b-partners",
     img: uiuxDesign,
     rightImg: service2,
   },
@@ -38,8 +38,8 @@ const servicesData = [
     title: "Agentic AI & Automation",
     description:
       "Workflows and AI agents that take on multi-step work — follow-ups, triage, reporting — and hand off to your team where judgment is needed. Add RAG, and they answer from your own documents, with sources.",
-    cta: "Get your code reviewed",
-    link: "/affordable-digital-marketing-services",
+    cta: "See Agentic AI",
+    link: "/capabilities",
     img: digitalMarketing,
     rightImg: service3,
   },
@@ -48,8 +48,8 @@ const servicesData = [
     title: "Machine Learning modals",
     description:
       "Models trained on your data to predict demand, recommend, match, score risk and personalize — with deep learning where images, text or speech are involved.",
-    cta: "Get your code reviewed",
-    link: "/mobile-app-development-services",
+    cta: "See ML Services",
+    link: "/capabilities",
     img: appDevelopement,
     rightImg: service4,
   },
