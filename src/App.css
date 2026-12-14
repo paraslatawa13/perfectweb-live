@@ -2205,7 +2205,8 @@ footer.styles-module_chatFooter__TGv0P {display: none;}.custom-chat-btn {padding
 /* ---------- Resources  ---------- */
 /* ---------- Resources GuidSection ---------- */
 
-.guides {
+.guides,
+.webinars {
   scroll-margin-top: 110px;
 }
 

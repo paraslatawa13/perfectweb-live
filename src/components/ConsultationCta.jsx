@@ -20,7 +20,7 @@ const resources = [
     title: "Scoping an AI project",
     text: "A live 30-minute session on what to ask before you commit budget.",
     cta: "Reserve a seat",
-    link: "/webinars/scoping-an-ai-project",
+    link: "/resources#webinars",
   },
   {
     tag: "Newsletter",

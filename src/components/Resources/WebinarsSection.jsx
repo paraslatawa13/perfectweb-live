@@ -14,8 +14,8 @@ const webinars = [
     schedule: "Every second Thursday, 5:00 PM IST",
     title: "Scoping an AI project",
     text: "A 30-minute session on what to ask before you commit budget to an AI or automation project.",
-    cta: "Reserve a seat",
-    link: "/webinars/scoping-an-ai-project",
+    cta: "Get notified",
+    link: "/resources#newsletter",
     image: liveImg,
     liveBadge: true, 
     playButton: true, 
@@ -27,8 +27,8 @@ const webinars = [
     status: "Recorded",
     title: "From manual to automated: a walkthrough",
     text: "A 20-minute recorded walkthrough of an ops automation project, start to finish.",
-    cta: "Watch the recording",
-    link: "/webinars/manual-to-automated",
+    cta: "Get notified",
+    link: "/resources#newsletter",
     image: recordedImg,
     liveBadge: false,
     playButton: true,
@@ -77,7 +77,7 @@ export default function WebinarsSection() {
   }, []);
 
   return (
-    <section className="webinars">
+    <section className="webinars" id="webinars">
       <div className="container">
         <div className="webinars__head">
           <div>
