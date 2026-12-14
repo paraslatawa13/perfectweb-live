@@ -160,7 +160,7 @@ const webDevFAQ = [
   },
   {
     question: "3. How many hours are generally required for website maintenance tasks?",
-    answer: "Website maintenance typically requires 5–20 hours per month for a small website. For a big website, it depends on complexity, updates needed, security checks, content edits, and performance optimizations required for smooth operation."
+    answer: "Website maintenance typically requires 5-20 hours per month for a small website. For a big website, it depends on complexity, updates needed, security checks, content edits, and performance optimizations required for smooth operation."
   },
   {
     question: "4. Why do websites go offline during maintenance, and how long does it usually last?",
@@ -355,7 +355,7 @@ function WebsiteSupportMaintenance() {
           {
             icon: MSIcon2,
             heading: "Improved Performance & Speed",
-            text: "Maintenance enhances website speed by cleaning up unused plugins, optimizing images, and updating code—boosting user experience, engagement, and conversion potential."
+            text: "Maintenance enhances website speed by cleaning up unused plugins, optimizing images, and updating code - boosting user experience, engagement, and conversion potential."
           },
           {
             icon: MSIcon3,
@@ -366,7 +366,7 @@ function WebsiteSupportMaintenance() {
           {
             icon: MSIcon4,
             heading: "Consistent User Experience",
-            text: "Ongoing maintenance ensures bug-free navigation, fast loading, and mobile compatibility—creating a seamless experience across devices and improving user satisfaction."
+            text: "Ongoing maintenance ensures bug-free navigation, fast loading, and mobile compatibility - creating a seamless experience across devices and improving user satisfaction."
           },
           {
             icon: MSIcon5,

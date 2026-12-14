@@ -154,7 +154,7 @@ const servicesData = [
     {
     img: CMSS7,
     title: "Headless CMS Development",
-    desc: "We build fast, API-driven headless CMS solutions that deliver content across multiple platforms—web, mobile, and IoT—providing unmatched flexibility, performance, and scalability.",
+    desc: "We build fast, API-driven headless CMS solutions that deliver content across multiple platforms - web, mobile, and IoT - providing unmatched flexibility, performance, and scalability.",
     link: "",
   },
     {
@@ -183,7 +183,7 @@ const webDevFAQ = [
   },
   {
     question: "3. Can a CMS-based website be customized?",
-    answer: "Yes, CMS platforms support full customization—from layout and themes to plugins—allowing you to tailor the website's appearance and features to your brand."
+    answer: "Yes, CMS platforms support full customization - from layout and themes to plugins - allowing you to tailor the website's appearance and features to your brand."
   },
   {
     question: "4. Will a CMS website be mobile-friendly and SEO-optimized?",
@@ -366,7 +366,7 @@ function CMSDevelopment() {
           {
             icon: CMSCIcon2,
             heading: "Scalable and Flexible Structure",
-            text: "CMS platforms grow with your business—add new pages, features, and integrations effortlessly as your needs evolve, without complex redevelopment or technical dependency."
+            text: "CMS platforms grow with your business - add new pages, features, and integrations effortlessly as your needs evolve, without complex redevelopment or technical dependency."
           },
           {
             icon: CMSCIcon3,

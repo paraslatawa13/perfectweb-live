@@ -26,7 +26,7 @@ const problems = [
         theme: "orange",
         icon: IoPeopleOutline,
         title: "No one on your team can explain the architecture",
-        text: "The code exists, but nobody — including whoever prompted it — could describe how the pieces fit together.",
+        text: "The code exists, but nobody - including whoever prompted it - could describe how the pieces fit together.",
     },
     {
         id: "launch",
@@ -43,7 +43,7 @@ export default function SoundFamiliar() {
             <div className="familiar__inner container">
                 <h2 className="familiar__title">Sound familiar?</h2>
                 <p className="familiar__subtitle">
-                    You don't need to know exactly what's wrong — just that something is.
+                    You don't need to know exactly what's wrong - just that something is.
                     These are the most common starting points.
                 </p>
 

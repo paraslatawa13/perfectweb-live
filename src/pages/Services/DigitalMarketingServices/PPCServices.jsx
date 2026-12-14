@@ -132,7 +132,7 @@ const servicesData = [
 const webDevFAQ = [
   {
     question: "1. What results can I expect from your PPC campaigns?",
-    answer: "From our PPC campaigns, you can expect 2x–3x ROAS in the initial stage. With a strong audience base, returns can grow significantly higher."
+    answer: "From our PPC campaigns, you can expect 2x-3x ROAS in the initial stage. With a strong audience base, returns can grow significantly higher."
   },
   {
     question: "2. How much budget should I allocate for PPC campaigns?",
@@ -194,7 +194,7 @@ function PPCServices() {
         <CommonHeroSection
             subtitle="PPC Marketing Services"
             title="ROI-Focused PPC Marketing Services"
-            description="We value every click because it directly impacts your revenue. With our PPC marketing services, we aim to deliver 4x–5x ROAS by analyzing campaigns, objectives, and goals."
+            description="We value every click because it directly impacts your revenue. With our PPC marketing services, we aim to deliver 4x-5x ROAS by analyzing campaigns, objectives, and goals."
             buttonText="Let's Get Started"
             buttonLink="/contact-us"
             image={webDevelopmentBanner}
@@ -260,7 +260,7 @@ function PPCServices() {
       clientSH = "70% Client Retention"
        clientSP = "Trusted by businesses for consistent growth."
        
-       leftTwoh = "4x–5x "
+       leftTwoh = "4x-5x "
        leftThreeh = "ROAS"
        leftfourh = "High returns with minimal wasted ad spend."
        

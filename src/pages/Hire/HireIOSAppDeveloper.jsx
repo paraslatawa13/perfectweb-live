@@ -102,7 +102,7 @@ const servicesData = [
 const webDevFAQ = [
   {
     question: "1. How many hours are typically needed to build a small iOS app?",
-    answer: "A small iOS app usually requires 120–250 hours, depending on features, design complexity, integrations, and testing needs. We provide precise estimates after reviewing your requirements."
+    answer: "A small iOS app usually requires 120-250 hours, depending on features, design complexity, integrations, and testing needs. We provide precise estimates after reviewing your requirements."
   },
   {
     question: "2. Can you build one app that works across all major platforms?",

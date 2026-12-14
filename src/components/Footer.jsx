@@ -27,7 +27,7 @@ const Footer = () => {
             <div className="col-md-3">
               <div className="social-media">
                 <p>
-                  Perfect Web Services delivers cutting-edge digital solutions—from web design and development to branding and marketing. We help businesses grow through creativity, technology, and strategy.
+                  Perfect Web Services delivers cutting-edge digital solutions - from web design and development to branding and marketing. We help businesses grow through creativity, technology, and strategy.
                 </p>
 
                

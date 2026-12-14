@@ -6,7 +6,7 @@ import discoveryImg from "../../assets/images/AICode/ai_last_img.webp";
 const cta = {
     eyebrow: "READY FOR A TECHNICAL DISCOVERY",
     title: "Get a free first look",
-    text: "Share the repo or a description of where it's stuck — we'll tell you honestly how bad it is and what it takes to fix.",
+    text: "Share the repo or a description of where it's stuck - we'll tell you honestly how bad it is and what it takes to fix.",
     buttons: [
         {
             id: "review",

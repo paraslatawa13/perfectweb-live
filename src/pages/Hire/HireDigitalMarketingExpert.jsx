@@ -32,12 +32,12 @@ const hiringData = [
   {
     heading: "Part-Time Hiring",
     content:
-      "Ideal for small businesses or startups — get flexible marketing support for specific campaigns, SEO, PPC, or social media without full-time commitments.",
+      "Ideal for small businesses or startups - get flexible marketing support for specific campaigns, SEO, PPC, or social media without full-time commitments.",
   },
   {
     heading: "Hourly or Project-Based Hiring",
     content:
-      "Engage our experts for short-term projects or hourly tasks — perfect for quick audits, ad optimizations, or one-time strategy implementations.",
+      "Engage our experts for short-term projects or hourly tasks - perfect for quick audits, ad optimizations, or one-time strategy implementations.",
   },
 ];
 

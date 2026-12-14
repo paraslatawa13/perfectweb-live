@@ -138,7 +138,7 @@ const webDevFAQ = [
   },
   {
     question: "4. How soon can I see results from SMO?",
-    answer: "SMO is a long-term approach, but businesses often see better engagement, organic follower growth, and improved brand visibility within 2–3 months."
+    answer: "SMO is a long-term approach, but businesses often see better engagement, organic follower growth, and improved brand visibility within 2-3 months."
   },
   {
     question: "5. Can SMO support SEO performance too?",
@@ -266,7 +266,7 @@ function SMOServices() {
           h4Class: "bgc"
         },
         {
-          plus: "3x–4x",
+          plus: "3x-4x",
           bottomText: "Engagement Growth achieved through creative and targeted social campaigns.",
           icon: HundredQualityAssurance,
           alt: "Product Delivery"

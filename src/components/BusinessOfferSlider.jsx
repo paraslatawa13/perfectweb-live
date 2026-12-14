@@ -11,7 +11,7 @@ import calcFreeImage from "../assets/images/calcfreeImage.webp";
 
 const slides = [
   {
-    title: "$250 Research Guides – Free Today!",
+    title: "$250 Research Guides - Free Today!",
     text: "Unlock expert research guides worth $250 designed to streamline your business processes and drive smarter decisions.",
     buttonText: "Get it Now",
     rightItems: ["Free Business Research Guide"],
@@ -23,7 +23,7 @@ const slides = [
     rightItems: ["Free Brainstorming Session", "Business Validation Support"],
   },
   {
-    title: "Get a Complete Business Growth Package – Free!",
+    title: "Get a Complete Business Growth Package - Free!",
     text: "Share your details and receive a tailored bundle of benefits, from competitive analysis to growth strategies.",
     buttonText: "Book Free Consultation",
     rightItems: [

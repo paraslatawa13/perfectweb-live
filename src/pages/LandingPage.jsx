@@ -61,7 +61,7 @@ const challengesData = [
           Web & Mobile App  <br/>Solutions That  <br/><span>Match Your Vision</span>
         </h1>
         <p className="hero-desc">
-          We help business owners turn ideas into powerful digital solutions through expert mobile app and web development services — at an affordable price.
+          We help business owners turn ideas into powerful digital solutions through expert mobile app and web development services - at an affordable price.
         </p>
         <div className="d-flex gap-3 flex-wrap">
           <a href="#contact" className="btn btn-primary bg-whitee">Let's Get Started <i className="bi bi-arrow-right ms-1"></i></a>
@@ -135,7 +135,7 @@ const challengesData = [
     <div className=" reveal visible">
       <h2 className="section-title" style={{ color: "#fff" }}>Experiencing Other Technology Gaps?</h2>
       <p className="mt-3" style={{color: "rgba(255,255,255,0.75)", maxWidth: "540px", margin: "12px auto 32px", fontSize: "0.97rem", lineHeight: "1.75"}}>
-        If you're facing challenges not mentioned above, feel free to share them with us. We'll analyze your situation and identify the right solution — because we're passionate about solving problems through smart web and app development.
+        If you're facing challenges not mentioned above, feel free to share them with us. We'll analyze your situation and identify the right solution - because we're passionate about solving problems through smart web and app development.
       </p>
       <a href="#contact" className="btn btn-primary bg-whitee">Share Now <i className="bi bi-send ms-1"></i></a>
     </div>
@@ -382,7 +382,7 @@ const challengesData = [
             <div className="contact-item-icon"><i className="bi bi-geo-alt"></i></div>
             <div className="contact-item-text">
               <strong>Available</strong>
-              <span>Worldwide – Remote Team</span>
+              <span>Worldwide - Remote Team</span>
             </div>
           </div>
         </div>
@@ -431,8 +431,8 @@ const challengesData = [
                 <select className="form-control-custom" style={{ appearance: "auto" }}>
                   <option value="">Select budget range</option>
                   <option>Under $1,000</option>
-                  <option>$1,000 – $5,000</option>
-                  <option>$5,000 – $15,000</option>
+                  <option>$1,000 - $5,000</option>
+                  <option>$5,000 - $15,000</option>
                   <option>$15,000+</option>
                 </select>
               </div>

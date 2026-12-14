@@ -191,7 +191,7 @@ export default function App() {
 
         <p style={styles.text}>
           We’re putting the finishing touches on something new. Our website will
-          be live very soon — thank you for your patience.
+          be live very soon - thank you for your patience.
         </p>
 
         <div style={styles.chips}>

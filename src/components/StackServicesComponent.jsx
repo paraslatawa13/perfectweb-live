@@ -1,5 +1,5 @@
 
-import React, { useState } from "react";
+import React from "react";
 import { Link } from "react-router-dom";
 import sideShape from "../assets/images/sideshape.webp";
 import webDevelopment from "../assets/images/Home/Web-Development.svg";
@@ -37,7 +37,7 @@ const servicesData = [
     id: 3,
     title: "Agentic AI & Automation",
     description:
-      "Workflows and AI agents that take on multi-step work — follow-ups, triage, reporting — and hand off to your team where judgment is needed. Add RAG, and they answer from your own documents, with sources.",
+      "Workflows and AI agents that take on multi-step work - follow-ups, triage, reporting - and hand off to your team where judgment is needed. Add RAG, and they answer from your own documents, with sources.",
     cta: "See Agentic AI",
     link: "/capabilities#agentic-ai-rag",
     img: digitalMarketing,
@@ -45,9 +45,9 @@ const servicesData = [
   },
   {
     id: 4,
-    title: "Machine Learning modals",
+    title: "Machine Learning models",
     description:
-      "Models trained on your data to predict demand, recommend, match, score risk and personalize — with deep learning where images, text or speech are involved.",
+      "Models trained on your data to predict demand, recommend, match, score risk and personalize - with deep learning where images, text or speech are involved.",
     cta: "See ML Services",
     link: "/capabilities#machine-learning",
     img: appDevelopement,
@@ -55,19 +55,10 @@ const servicesData = [
   },
 ];
 
+// Accent colour per card (matches its icon).
+const ACCENTS = ["#ff7a1a", "#22a95a", "#14b3a6", "#e0a100"];
+
 const StackServicesComponent = () => {
-  const [expanded, setExpanded] = useState({});
-
-  const toggleReadMore = (e, id) => {
-    e.preventDefault();
-    e.stopPropagation();
-
-    setExpanded((prev) => ({
-      ...prev,
-      [id]: !prev[id],
-    }));
-  };
-
   return (
     <div className="stackServicesComponents">
       <div className="container">
@@ -85,68 +76,31 @@ const StackServicesComponent = () => {
 
         <div className="row align-items-stretch">
           {/* LEFT: service boxes */}
-          <div className="col-md-6 col-12">
-            <div className="services-left">
-              {servicesData.map((service) => {
-                const isExpanded = !!expanded[service.id];
-                const words = service.description.split(" ");
-
-                return (
-                  <div
-                    className="services-list"
-                    key={service.id}
-                    tabIndex={0}
-                  >
-                    <Link
-                      to={service.link}
-                      className="service-link"
-                    >
-                      <div className="service-icon">
-                        <img
-                          src={service.img}
-                          alt={service.title}
-                          className="img-fluid"
-                        />
-                      </div>
-
-                      <div className="service-content">
-                        <h3>{service.title}</h3>
-
-                        <p>
-                          {isExpanded
-                            ? service.description
-                            : words.slice(0, 10).join(" ") +
-                              (words.length > 10 ? "..." : "")}
-
-                          {words.length > 20 && (
-                            <button
-                              type="button"
-                              onClick={(e) =>
-                                toggleReadMore(e, service.id)
-                              }
-                              className="read-more-btn"
-                            >
-                              {isExpanded ? "Read Less" : "Read More"}
-                              <i className="fa fa-angle-right"></i>
-                            </button>
-                          )}
-                        </p>
-
-                        {service.cta && (
-                          <p className="service-btn">
-                            {service.cta}
-                          </p>
-                        )}
-                      </div>
-                    </Link>
-                  </div>
-                );
-              })}
+          <div className="col-lg-7 col-12">
+            <div className="fs-grid">
+              {servicesData.map((service, i) => (
+                <Link
+                  to={service.link}
+                  className="fs-card"
+                  key={service.id}
+                  style={{ "--fs-accent": ACCENTS[i % ACCENTS.length] }}
+                >
+                  <span className="fs-icon">
+                    <img src={service.img} alt="" aria-hidden="true" />
+                  </span>
+                  <h3 className="fs-title">{service.title}</h3>
+                  <p className="fs-desc">{service.description}</p>
+                  <span className="fs-cta">
+                    {service.cta}
+                    <i className="fa fa-arrow-right" aria-hidden="true"></i>
+                  </span>
+                </Link>
+              ))}
             </div>
           </div>
 
           {/* RIGHT: video */}
-          <div className="col-md-6 col-12 stack-right-image">
+          <div className="col-lg-5 col-12 stack-right-image fs-media">
             <MotionDiv type="fadeInLeft">
               <video
                 className="services-video"

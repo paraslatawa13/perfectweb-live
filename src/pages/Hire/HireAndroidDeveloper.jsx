@@ -98,7 +98,7 @@ const servicesData = [
 const webDevFAQ = [
   {
     question: "How long does it take to develop an Android app?",
-    answer: "The Android development timeline depends on features, complexity, integrations, and design needs. Most basic apps take 4–8 weeks, while advanced, large-scale apps require more time."
+    answer: "The Android development timeline depends on features, complexity, integrations, and design needs. Most basic apps take 4-8 weeks, while advanced, large-scale apps require more time."
   },
   {
     question: "2. Can I hire an Android developer only for app maintenance?",
@@ -184,7 +184,7 @@ function HireAndroidDeveloper() {
       <HireBanner
         content={{
           title: "Hire Android App Developers with Ease",
-          description: "Hire top Android developers from Perfect Web Services for premium, scalable Android solutions. Bring an expert onto your project in as little as 4–8 hours.",
+          description: "Hire top Android developers from Perfect Web Services for premium, scalable Android solutions. Bring an expert onto your project in as little as 4-8 hours.",
           buttonText: "Start Your Project Now",
           buttonLink: "/contact-us",
         }}

@@ -52,7 +52,7 @@ const hiringData = [
   {
     heading: "Hybrid Model",
     content:
-      "Combine multiple models — like dedicated + hourly — for maximum flexibility, allowing you to scale resources as per evolving project demands",
+      "Combine multiple models - like dedicated + hourly - for maximum flexibility, allowing you to scale resources as per evolving project demands",
   },
 ];
 
@@ -104,7 +104,7 @@ const servicesData = [
 const webDevFAQ = [
   {
     question: "1. How long will it take to develop my WordPress website?",
-    answer: "The time estimation depends on project size and complexity. Generally, simple sites take 2–3 weeks, while advanced eCommerce or custom builds may require longer."
+    answer: "The time estimation depends on project size and complexity. Generally, simple sites take 2-3 weeks, while advanced eCommerce or custom builds may require longer."
   },
   {
     question: "2. Will my website design be SEO-optimized from the start?",

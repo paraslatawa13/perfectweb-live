@@ -7,7 +7,7 @@ const goals = [
     theme: "blue",
     title: "Start something new",
     description:
-      "A new website, app, or an online business from scratch — grocery, food delivery, marketplace, or a fresh digital product.",
+      "A new website, app, or an online business from scratch - grocery, food delivery, marketplace, or a fresh digital product.",
     cta: "See build paths",
     href: "/solutions#start-something-new",
     icon: Plus,
@@ -27,7 +27,7 @@ const goals = [
     theme: "green",
     title: "Rescue a stuck AI project",
     description:
-      "Cursor, Copilot or Claude got you most of the way, then stalled — we take over the code and finish it properly.",
+      "Cursor, Copilot or Claude got you most of the way, then stalled - we take over the code and finish it properly.",
     cta: "Get it reviewed",
     href: "/aicoderescue",
     icon: AlertTriangle,
@@ -37,7 +37,7 @@ const goals = [
     theme: "purple",
     title: "Evaluate a partner",
     description:
-      "You're technical — you want the architecture, stack, delivery process and security posture, not the pitch.",
+      "You're technical - you want the architecture, stack, delivery process and security posture, not the pitch.",
     cta: "Go to technical hub",
     href: "/b2b-partners",
     icon: ScanLine,
@@ -52,7 +52,7 @@ export default function GoalsSection() {
       <span className="goals__badge">TAILORED FOR YOUR GOALS</span>
       <h2 className="goals__title">What brings you here today?</h2>
       <p className="goals__subtitle">
-        Pick the one that fits — everything after this is built around your
+        Pick the one that fits - everything after this is built around your
         answer, not a service list.
       </p>
 

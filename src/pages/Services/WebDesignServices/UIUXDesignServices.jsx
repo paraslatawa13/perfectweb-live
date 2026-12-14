@@ -103,7 +103,7 @@ const servicesData = [
 const webDevFAQ = [
   {
     question: "1. How long does a UI/UX design project take?",
-    answer: "Project timelines depend on complexity. A simple app or website may take 1– 2 weeks, while enterprise-level solutions may take more time."
+    answer: "Project timelines depend on complexity. A simple app or website may take 1- 2 weeks, while enterprise-level solutions may take more time."
   },
   {
     question: "2. What deliverables can I expect from a UI/UX design service?",
@@ -182,7 +182,7 @@ function UIUXDesignServices() {
     
     <section className="service-i-w-t padd">
         <ImageWithText
-                title="Perfect Web Services – User-Centric Web Design that Fuels Business Growth"
+                title="Perfect Web Services - User-Centric Web Design that Fuels Business Growth"
                 description="According to leading agency reports, 80% of websites experience a decline in traffic due to poor user experience. If your site is dropping visitors, it could be next. Perfect Web Services has been delivering professional UI/UX design services for years, and we also offer a complimentary UI/UX audit for websites and mobile apps."
                 buttonText="Get Free Audit Now"
                 buttonLink="/contact-us"

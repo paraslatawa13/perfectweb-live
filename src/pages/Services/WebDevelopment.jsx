@@ -138,7 +138,7 @@ const webDevFAQ = [
   },
   {
     question: "3. How long does it take to develop a website?",
-    answer: "A standard website takes 4–6 weeks, while complex platforms require longer. Timelines depend on design, functionality, revisions, and your business requirements for completion."
+    answer: "A standard website takes 4-6 weeks, while complex platforms require longer. Timelines depend on design, functionality, revisions, and your business requirements for completion."
   },
   {
     question: "4. Do you develop mobile-friendly and SEO-optimized websites?",

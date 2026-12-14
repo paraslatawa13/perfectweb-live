@@ -124,7 +124,7 @@ const servicesData = [
 const webDevFAQ = [
   {
     question: "1. Which platform works best for building business apps?",
-    answer: "The choice depends on goals—native ensures performance, while cross-platform offers wider reach. We recommend solutions tailored to budget, scalability, and long-term business needs."
+    answer: "The choice depends on goals - native ensures performance, while cross-platform offers wider reach. We recommend solutions tailored to budget, scalability, and long-term business needs."
   },
   {
     question: "2. Are there performance differences between cross-platform and native apps?",
@@ -140,7 +140,7 @@ const webDevFAQ = [
   },
   {
     question: "5. What trending technologies are shaping mobile app development today?",
-    answer: "Emerging trends include AI integration, AR/VR experiences, cloud-based apps, 5G optimization, and IoT connectivity—helping businesses enhance engagement, functionality, and user experience with innovation."
+    answer: "Emerging trends include AI integration, AR/VR experiences, cloud-based apps, 5G optimization, and IoT connectivity - helping businesses enhance engagement, functionality, and user experience with innovation."
   }, 
 
 ];
@@ -202,7 +202,7 @@ function MobileAppDevelopment() {
     
     <section className="service-i-w-t padd">
         <ImageWithText
-                title="Perfect Web Services – Mobile App Development Company for Every Platform"
+                title="Perfect Web Services - Mobile App Development Company for Every Platform"
                 description="According to leading agency reports, 90% of users spend their time on mobile apps rather than browsers, with apps driving significantly higher conversions. We deliver multi-purpose, cross-platform mobile applications designed to accelerate business growth."
                 buttonText="Hire App Developer Now"
                 buttonLink="/contact-us"

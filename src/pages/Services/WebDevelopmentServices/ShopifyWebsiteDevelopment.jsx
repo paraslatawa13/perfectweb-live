@@ -144,7 +144,7 @@ const servicesData = [
 const webDevFAQ = [
   {
     question: "1. How long does it take to develop a Shopify store?",
-    answer: "Typically, 2–4 weeks, depending on design complexity, features, product count, and third-party integrations."
+    answer: "Typically, 2-4 weeks, depending on design complexity, features, product count, and third-party integrations."
   },
   {
     question: "2. Can you customize my existing Shopify theme?",

@@ -50,7 +50,7 @@ const steps = [
     theme: "orange",
     icon: TbShieldCheck,
     title: "Security",
-    text: "Exposed credentials, unvalidated inputs, broken authentication and vulnerable endpoints — we identify and address security risks before they become incidents.",
+    text: "Exposed credentials, unvalidated inputs, broken authentication and vulnerable endpoints - we identify and address security risks before they become incidents.",
     showLine: true,
     showArrow: true,
   },
@@ -215,7 +215,7 @@ export default function HowWeUnstuck() {
 
           <div className="unstuck__business-body">
             <h3 className="unstuck__business-title">
-              Solves the business requirement —{" "}
+              Solves the business requirement -{" "}
               <span>not a placeholder</span>
             </h3>
 
@@ -223,7 +223,7 @@ export default function HowWeUnstuck() {
               The finish line isn't code that simply compiles. It's
               software that actually solves the problem you hired us
               to solve, verified against your original business
-              requirements — not just the technology underneath it.
+              requirements - not just the technology underneath it.
             </p>
           </div>
 

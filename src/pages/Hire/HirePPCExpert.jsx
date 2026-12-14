@@ -94,7 +94,7 @@ const webDevFAQ = [
   },
   {
     question: "2. How long does it take to see PPC results?",
-    answer: "You can start seeing measurable PPC results within 1–2 weeks, depending on campaign setup, keyword strategy, budget size, and ad optimization quality."
+    answer: "You can start seeing measurable PPC results within 1-2 weeks, depending on campaign setup, keyword strategy, budget size, and ad optimization quality."
   },
   {
     question: "3. Do I need a large budget to start PPC advertising?",

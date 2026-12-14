@@ -25,7 +25,7 @@ const leftFaqs = [
 const rightFaqs = [
   {
     q: "Can our team review code before go-live?",
-    a: "Yes — staging access is set up in the first sprint, and every merge is reviewable on request.",
+    a: "Yes - staging access is set up in the first sprint, and every merge is reviewable on request.",
   },
   {
     q: "Do you work with an existing codebase, or only greenfield builds?",
@@ -37,7 +37,7 @@ const rightFaqs = [
   },
   {
     q: "What happens if we want to bring this in-house later?",
-    a: "You can — documentation and full ownership transfer are part of every handover, not an add-on.",
+    a: "You can - documentation and full ownership transfer are part of every handover, not an add-on.",
   },
 ];
 

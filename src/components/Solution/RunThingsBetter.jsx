@@ -9,7 +9,7 @@ const items = [
         icon: <Settings color="#fff" size={22} />,
         iconClass: "blue",
         title: "Automate operations",
-        text: "Repetitive tasks, manual data entry, and back-and-forth between tools — handled without a person in the loop.",
+        text: "Repetitive tasks, manual data entry, and back-and-forth between tools - handled without a person in the loop.",
     },
     {
         id: "leads",
@@ -23,7 +23,7 @@ const items = [
         icon: <Box color="#fff" size={22} />,
         iconClass: "purple",
         title: "Add AI to my product",
-        text: "Bring generative AI or machine learning into a product — whether it's support, search, recommendations.",
+        text: "Bring generative AI or machine learning into a product - whether it's support, search, recommendations.",
     },
 ];
 
@@ -36,7 +36,7 @@ export default function RunThingsBetter() {
                         Run things <span>better</span>
                     </h2>
                     <p className="subtitle">
-                        You already have a business or product running — you want it to do
+                        You already have a business or product running - you want it to do
                         more with less manual work.
                     </p>
 

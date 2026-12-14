@@ -11,7 +11,7 @@ const guides = [
     theme: "blue",
     tag: "Guide",
     title: "AI for operations teams",
-    text: "A practical read on where automation actually pays off — and where it doesn’t yet.",
+    text: "A practical read on where automation actually pays off - and where it doesn’t yet.",
     cta: "Download the guide",
     file: "/downloads/ai-for-operations-teams.pdf",
     image: aiGuideImg,

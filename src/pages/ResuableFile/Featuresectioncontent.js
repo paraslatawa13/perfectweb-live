@@ -34,20 +34,20 @@ export const TABS = [
     title: "Websites & web apps",
     sub: "Your 24/7 storefront, ID card and sales desk.",
     about:
-      "A website is a set of pages and a back-end that anyone can open from a link — no install, no app store. Today it is also where people check you out before they ever speak to you. A web app goes a step further: logins, dashboards and transactions, running in the browser.",
+      "A website is a set of pages and a back-end that anyone can open from a link - no install, no app store. Today it is also where people check you out before they ever speak to you. A web app goes a step further: logins, dashboards and transactions, running in the browser.",
     tech: ["React / Next.js", "Node / Python / PHP", "Headless CMS", "AWS / CDN"],
     cards: [
       {
         c: "blue",
         icon: Globe,
         t: "Branding & credibility",
-        d: "It is your company’s ID card. Before a call or a meeting, people look you up — a clear, fast site decides what they assume about you.",
+        d: "It is your company’s ID card. Before a call or a meeting, people look you up - a clear, fast site decides what they assume about you.",
       },
       {
         c: "orange",
         icon: Code,
         t: "Showcase your offers",
-        d: "Catalogues, pricing, packages and case studies — customers explore on their own time, without waiting for a sales call.",
+        d: "Catalogues, pricing, packages and case studies - customers explore on their own time, without waiting for a sales call.",
       },
       {
         c: "green",
@@ -59,7 +59,7 @@ export const TABS = [
         c: "purple",
         icon: DollarSign,
         t: "Sell & serve online",
-        d: "Online ordering, payments, customer portals and subscriptions — the works. Your business, on any device, for every customer.",
+        d: "Online ordering, payments, customer portals and subscriptions - the works. Your business, on any device, for every customer.",
       },
     ],
   },
@@ -85,7 +85,7 @@ export const TABS = [
         c: "orange",
         icon: Bell,
         t: "Bring customers back",
-        d: "Reminders, order updates and loyalty rewards that arrive as a notification — no ad spend needed to reach them again.",
+        d: "Reminders, order updates and loyalty rewards that arrive as a notification - no ad spend needed to reach them again.",
       },
       {
         c: "green",
@@ -97,7 +97,7 @@ export const TABS = [
         c: "purple",
         icon: CreditCard,
         t: "Book, pay & track",
-        d: "Appointments, payments and live status in a few taps — the experience people now expect from any serious brand.",
+        d: "Appointments, payments and live status in a few taps - the experience people now expect from any serious brand.",
       },
     ],
   },
@@ -135,7 +135,7 @@ export const TABS = [
         c: "purple",
         icon: BadgeCheck,
         t: "People & support",
-        d: "Accounts created and checklists sent — or the ticket routed to the right person.",
+        d: "Accounts created and checklists sent - or the ticket routed to the right person.",
       },
     ],
   },
@@ -148,7 +148,7 @@ export const TABS = [
     title: "Agentic AI & RAG",
     sub: "Automation follows the script. Agents handle what the script didn’t expect.",
     about:
-      "An AI agent is given a goal and a defined set of actions — read, search, draft, update, ask a person. It plans the steps itself and hands off where judgment is needed. RAG (retrieval-augmented generation) lets it answer from your own documents and data, with sources, rather than guessing.",
+      "An AI agent is given a goal and a defined set of actions - read, search, draft, update, ask a person. It plans the steps itself and hands off where judgment is needed. RAG (retrieval-augmented generation) lets it answer from your own documents and data, with sources, rather than guessing.",
     tech: [
       "LangChain / LangGraph",
       "LLM agents + tool-calling",
@@ -161,7 +161,7 @@ export const TABS = [
         c: "blue",
         icon: MessageCircle,
         t: "Lead follow-up",
-        d: "Reads each enquiry, researches the company, drafts a personal reply and books the call — a rep reviews before it goes.",
+        d: "Reads each enquiry, researches the company, drafts a personal reply and books the call - a rep reviews before it goes.",
       },
       {
         c: "orange",
@@ -192,7 +192,7 @@ export const TABS = [
     title: "Machine learning",
     sub: "Models that learn from your data to predict, recommend and spot what people miss.",
     about:
-      "Machine learning finds patterns in your past data and uses them on new cases — which product to show, which customer may leave, which transaction looks wrong. Deep learning, a more powerful branch, handles images, speech and free-form text.",
+      "Machine learning finds patterns in your past data and uses them on new cases - which product to show, which customer may leave, which transaction looks wrong. Deep learning, a more powerful branch, handles images, speech and free-form text.",
     tech: [
       "Python / scikit-learn",
       "Deep learning (PyTorch)",
@@ -235,7 +235,7 @@ export const TABS = [
     title: "SEO & digital marketing",
     sub: "A great product nobody finds is still invisible.",
     about:
-      "SEO makes your site easy for search engines to understand and for the right people to find. Digital marketing adds paid ads, content and email on top — all measured, so spend goes where it pays back.",
+      "SEO makes your site easy for search engines to understand and for the right people to find. Digital marketing adds paid ads, content and email on top - all measured, so spend goes where it pays back.",
     tech: [
       "Structured data",
       "Technical SEO",

@@ -103,7 +103,7 @@ const servicesData = [
   {
     img: EcommerceWebsite,
     title: "E-Commerce Website Design",
-    desc: "Our e-commerce designs deliver optimized product pages, secure checkout, and smooth navigation on Shopify, WooCommerce, and Magento—helping businesses maximize conversions and grow online revenue.",
+    desc: "Our e-commerce designs deliver optimized product pages, secure checkout, and smooth navigation on Shopify, WooCommerce, and Magento - helping businesses maximize conversions and grow online revenue.",
     link: "#",
   },
   {
@@ -121,7 +121,7 @@ const servicesData = [
   {
     img: AppDesign,
     title: "App Design (iOS & Android)",
-    desc: "We create engaging mobile app designs with intuitive navigation, sleek interfaces, and interactive elements—delivering an excellent user experience that improves retention and satisfaction.",
+    desc: "We create engaging mobile app designs with intuitive navigation, sleek interfaces, and interactive elements - delivering an excellent user experience that improves retention and satisfaction.",
     link: "#",
   },
 ];
@@ -130,7 +130,7 @@ const servicesData = [
 const webDevFAQ = [
   {
     question: "1. How long does it take to design a website?",
-    answer: "A website typically takes 1–6 weeks, depending on size, complexity, and revisions. Custom features or e-commerce functionality may extend the timeline."
+    answer: "A website typically takes 1-6 weeks, depending on size, complexity, and revisions. Custom features or e-commerce functionality may extend the timeline."
   },
   {
     question: "2. What is included in your web design services?",

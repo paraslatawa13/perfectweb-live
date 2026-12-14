@@ -138,7 +138,7 @@ const webDevFAQ = [
   },
   {
     question: "2. How long does it take to develop a WordPress website?",
-    answer: " Depending on complexity, it typically takes 2–6 weeks to develop a fully functional WordPress website."
+    answer: " Depending on complexity, it typically takes 2-6 weeks to develop a fully functional WordPress website."
   },
   {
     question: "3. Can you customize existing WordPress themes?",
@@ -307,7 +307,7 @@ function CustomWordpressDevelopment() {
       {/*ServicesCover*/}
       <section className="ServiceCoverSection padd pt-0">
         <ServicesCover
-        sectionTitle="Perfect Web Services – Your Trusted WordPress Development Partner"
+        sectionTitle="Perfect Web Services - Your Trusted WordPress Development Partner"
         sectionSubText="Partner with a team of skilled WordPress professionals dedicated to turning your vision into reality. We leverage the latest trends, tools, and best practices across every phase of development strategy and design, from security and code quality to deliver exceptional solutions that stand out in the digital space."
         services={[
           {

@@ -121,11 +121,11 @@ const webDevFAQ = [
   },
   {
     question: "How long does it take to see results from digital marketing?",
-    answer: "Timelines vary by service. SEO can take 4–6 months, while paid ads and social campaigns often deliver measurable results within weeks of launch."
+    answer: "Timelines vary by service. SEO can take 4-6 months, while paid ads and social campaigns often deliver measurable results within weeks of launch."
   },
   {
     question: "Which digital marketing channels do you specialize in?",
-    answer: "We excel in SEO, PPC, social media marketing, content creation, email marketing, and conversion optimization—selecting the right mix to fit your goals."
+    answer: "We excel in SEO, PPC, social media marketing, content creation, email marketing, and conversion optimization - selecting the right mix to fit your goals."
   },
   {
     question: "Can you help my business if I’m targeting international customers?",
@@ -237,7 +237,7 @@ function DigitalMarketing() {
       clientSH = "70% Client Retention Rate"
        clientSP = "Long-term partnerships built on trust and consistent performance."
        
-       leftTwoh = "4x–5x "
+       leftTwoh = "4x-5x "
        leftThreeh = "ROAS"
        leftfourh = "Strategies designed to maximize returns while minimizing ad spend."
        

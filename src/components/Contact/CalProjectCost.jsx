@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 const CalProjectCost = ({ 
   title = "Calculate Your Project Cost", 
-  description = "Get a quick, transparent estimate for your website, app, or digital solution—tailored to your needs.", 
+  description = "Get a quick, transparent estimate for your website, app, or digital solution - tailored to your needs.", 
   buttonText = "Start Cost Calculator", 
   buttonLink = "/contact-us", 
   image = ProjectCost 

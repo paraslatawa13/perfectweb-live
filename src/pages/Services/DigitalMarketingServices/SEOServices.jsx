@@ -131,7 +131,7 @@ const servicesData = [
 const webDevFAQ = [
   {
     question: "1. How long does SEO take to show results?",
-    answer: "SEO is a long-term strategy, but local businesses can often see results like improved rankings and leads within 2–3 months, while 3–6 months is ideal for significant growth."
+    answer: "SEO is a long-term strategy, but local businesses can often see results like improved rankings and leads within 2-3 months, while 3-6 months is ideal for significant growth."
   },
   {
     question: "2. Why is SEO important for my business?",
@@ -348,7 +348,7 @@ function SEOServices() {
           {
             icon: DSCIcon6,
             heading: "Long-Term Revenue Growth",
-            text: "SEO delivers compounding results—the more optimized your site becomes, the more traffic, leads, and sales it generates, fueling steady and scalable business growth over the years."
+            text: "SEO delivers compounding results - the more optimized your site becomes, the more traffic, leads, and sales it generates, fueling steady and scalable business growth over the years."
           },
         ]}
       />

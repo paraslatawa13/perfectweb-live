@@ -51,7 +51,7 @@ const hiringData = [
   {
     heading: "Hybrid Model",
     content:
-      "Combine multiple models — like dedicated + hourly — for maximum flexibility, allowing you to scale resources as per evolving project demands",
+      "Combine multiple models - like dedicated + hourly - for maximum flexibility, allowing you to scale resources as per evolving project demands",
   },
 ];
 

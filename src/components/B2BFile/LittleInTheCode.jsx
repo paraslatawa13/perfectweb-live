@@ -38,7 +38,7 @@ export default function LittleInTheCode() {
           </div>
         </div>
 
-        <p className="lic__sub">We do — for SMBs and ScaleUs:</p>
+        <p className="lic__sub">We do - for SMBs and ScaleUs:</p>
 
         <ul className="lic__pills">
           {services.map((label) => (

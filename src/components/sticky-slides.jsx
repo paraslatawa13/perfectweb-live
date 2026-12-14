@@ -8,7 +8,7 @@ import freeEstimates from "../assets/images/Home/Free-Estimates.svg";
 
 const slides = [
   {
-    title: "$250 Research Guides – Free Today!",
+    title: "$250 Research Guides - Free Today!",
     text: "Unlock expert research guides worth $250 designed to streamline your business processes and drive smarter decisions.",
     img: journeyPic,
     buttonText: "Get it Now",
@@ -29,7 +29,7 @@ const slides = [
     },
   },
   {
-    title: "Get a Complete Business Growth Package – Free!",
+    title: "Get a Complete Business Growth Package - Free!",
     text: "Share your details and receive a tailored bundle of benefits, from competitive analysis to growth strategies, designed to accelerate your business success.",
     img: partnerBG,
     buttonText: "Grab it Now",

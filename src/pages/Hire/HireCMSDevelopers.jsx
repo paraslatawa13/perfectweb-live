@@ -54,7 +54,7 @@ const hiringData = [
   {
     heading: "Hybrid Model",
     content:
-      "Combine multiple models — like dedicated + hourly — for maximum flexibility, allowing you to scale resources as per evolving project demands",
+      "Combine multiple models - like dedicated + hourly - for maximum flexibility, allowing you to scale resources as per evolving project demands",
   },
 ];
 
@@ -77,7 +77,7 @@ const servicesData = [
     {
     img: Shopify,
     title: "Shopify",
-    desc: " Perfect Web Services’ Shopify developers craft high-performing online stores with custom themes, app integrations, and smooth checkout experiences—helping businesses scale and maximize eCommerce sales effectively.",
+    desc: " Perfect Web Services’ Shopify developers craft high-performing online stores with custom themes, app integrations, and smooth checkout experiences - helping businesses scale and maximize eCommerce sales effectively.",
     link: "/shopify-website-development-services",
   },
     {

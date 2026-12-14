@@ -8,9 +8,9 @@ const NARROW = "(max-width: 575px)";
 
 /**
  * Day + time picker in the visitor's own timezone.
- * - slots:   free times (UTC ISO strings) — clickable
- * - taken:   booked/blocked times — shown greyed out with a "Booked" badge
- * - current: the customer's existing booking (reschedule page) — marked "Your booking"
+ * - slots:   free times (UTC ISO strings) - clickable
+ * - taken:   booked/blocked times - shown greyed out with a "Booked" badge
+ * - current: the customer's existing booking (reschedule page) - marked "Your booking"
  * - value:   the selected time
  */
 export default function SlotPicker({ slots, taken = [], current = null, value, onChange, timezone }) {

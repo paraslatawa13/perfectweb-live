@@ -89,7 +89,7 @@ const servicesData = [
 const webDevFAQ = [
   {
     question: "1. How long will social media marketing take for my business?",
-    answer: "Social media marketing is an ongoing process. Typically, visible engagement and follower growth start within 2–3 months of consistent posting and strategy execution."
+    answer: "Social media marketing is an ongoing process. Typically, visible engagement and follower growth start within 2-3 months of consistent posting and strategy execution."
   },
   {
     question: "2. How can I evaluate your efforts’ results for my social media channels?",

@@ -123,7 +123,7 @@ const servicesData = [
   {
     img: APicon5,
     title: "API Process Automation",
-    desc: "We use APIs to automate tasks like updates, testing, or deployments—saving time, reducing errors, and increasing your team’s productivity.",
+    desc: "We use APIs to automate tasks like updates, testing, or deployments - saving time, reducing errors, and increasing your team’s productivity.",
     link: "",
   },
   {

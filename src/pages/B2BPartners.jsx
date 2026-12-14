@@ -63,7 +63,7 @@ export default function B2BPartners() {
               <span className="ph__bar" aria-hidden="true" />
 
               <p className="ph__lead">
-                No business framing here — architecture, delivery process, and security posture, the way you'd actually evaluate a partner.
+                No business framing here - architecture, delivery process, and security posture, the way you'd actually evaluate a partner.
               </p>
             </div>
             <div className="ph__img col-lg-4">

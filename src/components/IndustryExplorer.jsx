@@ -148,13 +148,13 @@ const intros = {
     business: {
       tag: "REAL EXAMPLE",
       title: "One idea, explained your way",
-      lead: "Every capability on this site reads differently depending on who's looking. Try it — switch the view below the way your team would.",
+      lead: "Every capability on this site reads differently depending on who's looking. Try it - switch the view below the way your team would.",
       link: "See all capabilities",
     },
     approach: {
       tag: "OUR PROCESS",
       title: "From first call to live store, in clear steps",
-      lead: "Here is how a retail project runs with us — short cycles, a working demo every week and no surprises at launch.",
+      lead: "Here is how a retail project runs with us - short cycles, a working demo every week and no surprises at launch.",
       link: "See our process",
     },
     technical: {

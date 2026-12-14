@@ -7,7 +7,7 @@ const cards = [
     icon: <House color="#fff" size={26} />,
     iconClass: "blue",
     title: "Start an online business",
-    text: "Grow, do food delivery, D2C, or a service business — go from idea to a live, orderable product.",
+    text: "Grow, do food delivery, D2C, or a service business - go from idea to a live, orderable product.",
     href: "#",
   },
   {
@@ -15,7 +15,7 @@ const cards = [
     icon: <CodeXml color="#fff" size={26} />,
     iconClass: "orange",
     title: "Modernize my website or app",
-    text: "Your current site or app is holding the business back — we rebuild it without losing what already works.",
+    text: "Your current site or app is holding the business back - we rebuild it without losing what already works.",
     href: "#",
   },
   {
@@ -23,7 +23,7 @@ const cards = [
     icon: <Users color="#fff" size={26} />,
     iconClass: "purple",
     title: "Build a marketplace or platform",
-    text: "Connect buyers and sellers, or multiple locations, on one platform — your own Swiggy or Airbnb.",
+    text: "Connect buyers and sellers, or multiple locations, on one platform - your own Swiggy or Airbnb.",
     href: "#",
   },
 ];
@@ -37,7 +37,7 @@ export default function StartSomethingNew() {
         </h2>
         <p className="subtitle">
           You need a website, app, or an online business that doesn't exist yet
-          — or needs a full rebuild.
+          - or needs a full rebuild.
         </p>
 
         <div className="grid">

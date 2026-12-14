@@ -34,7 +34,7 @@ const options = [
     icon: IoChatbubblesOutline,
     label: "Chat",
     title: "Quick question first?",
-    text: "Message us directly — no form, no wait.",
+    text: "Message us directly - no form, no wait.",
     cta: "WhatsApp us",
     link: "https://wa.me/910000000000", 
     external: true,
@@ -50,7 +50,7 @@ export default function ReadyToTalk() {
             Ready <span>to talk</span> instead?
           </h2>
           <p className="rtt__text">
-            Skip the reading list — tell us the situation directly and we’ll
+            Skip the reading list - tell us the situation directly and we’ll
             tell you what fits.
           </p>
           <Link to="/aicoderescue/book" className="rtt__btn">

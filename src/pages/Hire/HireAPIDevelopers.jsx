@@ -54,7 +54,7 @@ const hiringData = [
   {
     heading: "Hybrid Model",
     content:
-      "Combine multiple models — like dedicated + hourly — for maximum flexibility, allowing you to scale resources as per evolving project demands",
+      "Combine multiple models - like dedicated + hourly - for maximum flexibility, allowing you to scale resources as per evolving project demands",
   },
 ];
 
@@ -62,7 +62,7 @@ const servicesData = [
   {
     img: CustomAPIDevelopment,
     title: "Custom API Development",
-    desc: "We build tailor-made APIs to match your unique business needs—ensuring smooth data exchange, secure communication, and seamless connectivity between your applications and platforms.",
+    desc: "We build tailor-made APIs to match your unique business needs - ensuring smooth data exchange, secure communication, and seamless connectivity between your applications and platforms.",
     link: "",
   },
     {
@@ -80,13 +80,13 @@ const servicesData = [
     {
     img: ThirdPartyAPiImplementation,
     title: "Third-Party API Implementation",
-    desc: "Enhance your app’s capabilities with powerful third-party API integrations, including Google, Salesforce, HubSpot, and more—ensuring compatibility, performance, and reliability.",
+    desc: "Enhance your app’s capabilities with powerful third-party API integrations, including Google, Salesforce, HubSpot, and more - ensuring compatibility, performance, and reliability.",
     link: "",
   },
     {
     img: APIMandOptimization,
     title: "API Maintenance & Optimization",
-    desc: "We monitor, update, and optimize APIs for performance, speed, and security—ensuring your integrations remain reliable, efficient, and aligned with evolving business goals.",
+    desc: "We monitor, update, and optimize APIs for performance, speed, and security - ensuring your integrations remain reliable, efficient, and aligned with evolving business goals.",
     link: "",
   },
 

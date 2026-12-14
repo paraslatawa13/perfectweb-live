@@ -5,7 +5,7 @@ const steps = [
   {
     id: 1,
     title: "Scope the problem, not the tech",
-    text: "We start with your business priorities — marketing, sales, operations, automation, scalability or analytics — and then define the right solution around those goals, from a focused MVP to a complete system.",
+    text: "We start with your business priorities - marketing, sales, operations, automation, scalability or analytics - and then define the right solution around those goals, from a focused MVP to a complete system.",
   },
   {
     id: 2,
@@ -15,7 +15,7 @@ const steps = [
   {
     id: 3,
     title: "Launch, measure, and improve",
-    text: "We track real business results, fix what falls short, and add features as your needs evolve — continuously improving performance, profitability and growth.",
+    text: "We track real business results, fix what falls short, and add features as your needs evolve - continuously improving performance, profitability and growth.",
   },
 ];
 
@@ -35,7 +35,7 @@ export default function ProjectProcess() {
           How a project actually <span>runs</span>
         </h2>
         <p className="subtitle">
-          From idea to launch, here's how we make it happen — step by step.
+          From idea to launch, here's how we make it happen - step by step.
         </p>
 
         <div className="pp-body">

@@ -16,7 +16,7 @@ export default function AuthorDetails() {
     // You can handle that gracefully.
     if (!author) {
       console.warn(
-        "No author data found — you might need to fetch it again if needed.",
+        "No author data found - you might need to fetch it again if needed.",
       );
     }
   }, [author]);

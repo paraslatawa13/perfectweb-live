@@ -166,7 +166,7 @@ const stepsData = [
   {
     img: Six,
     title: "Ongoing Support & Growth",
-    desc: "We don’t stop at launch—our experts provide continuous updates, maintenance, and feature enhancements to keep your app competitive and growing.",
+    desc: "We don’t stop at launch - our experts provide continuous updates, maintenance, and feature enhancements to keep your app competitive and growing.",
   },
 ];
 

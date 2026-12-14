@@ -278,7 +278,7 @@ export default function BookSession() {
 
             <div className="bk-price">
               <span>Booking fee</span>
-              <strong>{priceLabel || "—"}</strong>
+              <strong>{priceLabel || "-"}</strong>
             </div>
             <p className="bk-policy">
               No cancellations. You can reschedule up to {config?.reschedule_cutoff_hours ?? 12} hours before your session using the link in your email.
@@ -355,7 +355,7 @@ export default function BookSession() {
                 <Turnstile siteKey={config?.turnstile_site_key} onToken={setTurnstileToken} />
 
                 <button type="submit" className="bk-btn bk-btn-primary" disabled={busy || !config?.enabled}>
-                  {busy ? "Sending code…" : "Continue – verify my email"}
+                  {busy ? "Sending code…" : "Continue - verify my email"}
                 </button>
                 <p className="bk-note">We'll email you a one-time code to confirm it's really you before payment.</p>
               </form>
@@ -428,7 +428,7 @@ export default function BookSession() {
             {step === "error" && (
               <div className="bk-result bk-result-error">
                 <XCircle size={56} />
-                <h2>{result?.status === "needs_attention" ? "Payment received – we'll be in touch" : "Booking not completed"}</h2>
+                <h2>{result?.status === "needs_attention" ? "Payment received - we'll be in touch" : "Booking not completed"}</h2>
                 <p>{failMessage}</p>
                 {result?.status !== "needs_attention" && (
                   <button type="button" className="bk-btn bk-btn-primary" onClick={restart}>Try again</button>

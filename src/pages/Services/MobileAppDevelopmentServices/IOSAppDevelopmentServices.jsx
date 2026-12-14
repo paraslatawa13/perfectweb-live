@@ -110,7 +110,7 @@ const webDevFAQ = [
   },
   {
     question: "2. How long does it take to build an iOS app?",
-    answer: "The timeline depends on features, complexity, and integrations. On average, iOS app development takes 3–6 months, including design, coding, and testing phases."
+    answer: "The timeline depends on features, complexity, and integrations. On average, iOS app development takes 3-6 months, including design, coding, and testing phases."
   },
   {
     question: "3. Do you provide support after the iOS app launch?",
@@ -179,7 +179,7 @@ function IOSAppDevelopmentServices() {
     
     <section className="service-i-w-t padd">
         <ImageWithText
-                title="Perfect Web Services – Your Trusted iOS Development Company"
+                title="Perfect Web Services - Your Trusted iOS Development Company"
                 description="With over 1.8 billion active Apple devices, iOS apps lead in engagement and revenue. Perfect Web Services creates innovative iOS apps that boost user retention, accelerate conversions, and drive measurable business success."
                 buttonText="Hire iOS App Developer Now"
                 buttonLink="/contact-us"

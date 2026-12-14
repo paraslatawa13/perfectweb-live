@@ -53,7 +53,7 @@ const hiringData = [
   {
     heading: "Hybrid Model",
     content:
-      "Combine multiple models — like dedicated + hourly — for maximum flexibility, allowing you to scale resources as per evolving project demands",
+      "Combine multiple models - like dedicated + hourly - for maximum flexibility, allowing you to scale resources as per evolving project demands",
   },
 ];
 
@@ -109,7 +109,7 @@ const webDevFAQ = [
   },
   {
     question: "2. How long does it take to design and develop a website?",
-    answer: "Depending on project complexity, web design typically takes 2–6 weeks, including research, design, revisions, and development to ensure a fully functional, custom-built website."
+    answer: "Depending on project complexity, web design typically takes 2-6 weeks, including research, design, revisions, and development to ensure a fully functional, custom-built website."
   },
   {
     question: "3. Will my website be mobile-friendly and SEO-optimized?",
